@@ -1,6 +1,7 @@
 {
   "model": "gemini-2.0-flash",
   "posts_per_run": 2,
+  "drafts_chat_id": 8506265809,
   "news_feeds": [
     "https://feeds.feedburner.com/TheHackersNews",
     "https://www.bleepingcomputer.com/feed/",

@@ -10,12 +10,25 @@ STATE_PATH = ROOT / "state.json"
 CONFIG_PATH = ROOT / "config.json"
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-DRAFTS_CHAT_ID = os.environ.get("DRAFTS_CHAT_ID", "")
 API = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 
 def load_config():
     return json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+
+
+def _drafts_chat_id():
+    """Avval env (secret), bo'lmasa config.json dan oladi."""
+    v = os.environ.get("DRAFTS_CHAT_ID", "").strip()
+    if v:
+        return v
+    try:
+        return str(load_config().get("drafts_chat_id", "")).strip()
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+DRAFTS_CHAT_ID = _drafts_chat_id()
 
 
 def load_state():
