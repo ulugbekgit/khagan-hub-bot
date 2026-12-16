@@ -1,6 +1,6 @@
 {
   "provider": "openrouter",
-  "model": "meta-llama/llama-3.3-70b-instruct:free",
+  "model": "z-ai/glm-5.3:free",
   "posts_per_run": 2,
   "drafts_chat_id": 8506265809,
   "news_feeds": [
