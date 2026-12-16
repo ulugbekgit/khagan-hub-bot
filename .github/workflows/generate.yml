@@ -1,0 +1,38 @@
+name: generate-drafts
+
+on:
+  schedule:
+    # Kuniga 2 marta (UTC). UTC+5 bo'yicha ~11:00 va ~20:00
+    - cron: "0 6 * * *"
+    - cron: "0 15 * * *"
+  workflow_dispatch: {}   # qo'lda ham ishga tushirish mumkin
+
+permissions:
+  contents: write
+
+concurrency:
+  group: khagan-state
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Draftlarni yaratish
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRAFTS_CHAT_ID: ${{ secrets.DRAFTS_CHAT_ID }}
+        run: python generate.py
+      - name: Holatni saqlash
+        run: |
+          git config user.name "khagan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json || true
+          git commit -m "state: generate" || echo "o'zgarish yo'q"
+          git push || echo "push kerak emas"

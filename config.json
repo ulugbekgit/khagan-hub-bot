@@ -1,0 +1,41 @@
+{
+  "model": "gemini-2.0-flash",
+  "posts_per_run": 2,
+  "news_feeds": [
+    "https://feeds.feedburner.com/TheHackersNews",
+    "https://www.bleepingcomputer.com/feed/",
+    "https://portswigger.net/daily-swig/rss.xml"
+  ],
+  "channels": {
+    "cyber_hub": {
+      "id": -1005959449861,
+      "name": "Cyber hub uz",
+      "mode": "news",
+      "topic": "Umumiy kiberxavfsizlik yangiliklari va muhim hodisalar digesti"
+    },
+    "ctf": {
+      "id": -1005981337167,
+      "name": "CaptureFlagUz",
+      "mode": "lesson",
+      "topic": "CTF (Capture The Flag): web, crypto, pwn, reverse, forensics, osint kategoriyalari bo'yicha amaliy o'quv postlari, texnikalar, mashq platformalari va asboblar. Faqat o'quv/ruxsat etilgan lab uchun."
+    },
+    "jobs": {
+      "id": -1005644352007,
+      "name": "Security Jobs",
+      "mode": "lesson",
+      "topic": "Kiberxavfsizlik karyerasi: kasblar, maoshlar, sertifikatlar (Security+, OSCP, CISSP), rezyume va vakansiya maslahatlari"
+    },
+    "llm": {
+      "id": -1006079246339,
+      "name": "LLM security",
+      "mode": "lesson",
+      "topic": "AI/LLM xavfsizligi: OWASP LLM Top 10, prompt injection, ma'lumot sizishi, modelni himoyalash. O'quv maqsadida."
+    },
+    "kali": {
+      "id": -1005776414626,
+      "name": "Kali lab",
+      "mode": "lesson",
+      "topic": "Kali Linux va pentest asboblari (nmap, ffuf, hashcat, wireshark, metasploit...), terminal/bash hiylalari. Har post 1 asbob yoki hiyla, amaliy misol bilan. Faqat ruxsat etilgan tizimlar uchun."
+    }
+  }
+}

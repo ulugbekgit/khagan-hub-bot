@@ -1,0 +1,35 @@
+name: publish-approved
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # har 30 daqiqada
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: khagan-state
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tasdiqlanganlarni joylash
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          DRAFTS_CHAT_ID: ${{ secrets.DRAFTS_CHAT_ID }}
+        run: python publish.py
+      - name: Holatni saqlash
+        run: |
+          git config user.name "khagan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json || true
+          git commit -m "state: publish" || echo "o'zgarish yo'q"
+          git push || echo "push kerak emas"
