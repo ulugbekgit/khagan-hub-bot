@@ -1,6 +1,6 @@
 {
-  "provider": "groq",
-  "model": "llama-3.3-70b-versatile",
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.3-70b-instruct:free",
   "posts_per_run": 2,
   "drafts_chat_id": 8506265809,
   "news_feeds": [

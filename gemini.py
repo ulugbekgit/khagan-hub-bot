@@ -7,13 +7,38 @@ import requests
 
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 GROQ_KEY = os.environ.get("GROQ_API_KEY", "")
+OPENROUTER_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 
 
-def generate(model, prompt, provider="groq"):
-    provider = (provider or "groq").lower()
+def generate(model, prompt, provider="openrouter"):
+    provider = (provider or "openrouter").lower()
     if provider == "gemini":
         return _gemini(model, prompt)
-    return _groq(model, prompt)
+    if provider == "groq":
+        return _groq(model, prompt)
+    return _openrouter(model, prompt)
+
+
+def _openrouter(model, prompt):
+    url = "https://openrouter.ai/api/v1/chat/completions"
+    headers = {
+        "Authorization": f"Bearer {OPENROUTER_KEY}",
+        "HTTP-Referer": "https://github.com/ulugbekgit/khagan-hub-bot",
+        "X-Title": "Khagan Hub",
+    }
+    payload = {
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.9,
+        "max_tokens": 2048,
+    }
+    try:
+        r = requests.post(url, json=payload, headers=headers, timeout=90)
+        data = r.json()
+        return data["choices"][0]["message"]["content"]
+    except Exception:  # noqa: BLE001
+        print(f"[openrouter] kutilmagan javob: {json.dumps(data)[:600] if 'data' in dir() else '-'}")
+        return ""
 
 
 def _groq(model, prompt):
