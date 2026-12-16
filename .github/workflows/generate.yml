@@ -26,6 +26,7 @@ jobs:
       - name: Draftlarni yaratish
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DRAFTS_CHAT_ID: ${{ secrets.DRAFTS_CHAT_ID }}
         run: python generate.py

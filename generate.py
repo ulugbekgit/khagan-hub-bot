@@ -67,6 +67,7 @@ def main():
 
     n = cfg.get("posts_per_run", 2)
     model = cfg["model"]
+    provider = cfg.get("provider", "groq")
     news = fetch_news(cfg["news_feeds"]) if any(
         c["mode"] == "news" for c in cfg["channels"].values()) else []
 
@@ -82,7 +83,7 @@ def main():
         else:
             prompt = prompt_lesson(ch["topic"], n, recent)
 
-        raw = gemini.generate(model, prompt)
+        raw = gemini.generate(model, prompt, provider)
         posts = gemini.extract_json_array(raw)
         if not posts:
             print(f"[{key}] Gemini post bermadi")
