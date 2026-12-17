@@ -66,7 +66,7 @@ def main():
     state.setdefault("seen_links", [])
 
     n = cfg.get("posts_per_run", 2)
-    model = cfg["model"]
+    models = [cfg["model"]] + cfg.get("fallback_models", [])
     provider = cfg.get("provider", "groq")
     news = fetch_news(cfg["news_feeds"]) if any(
         c["mode"] == "news" for c in cfg["channels"].values()) else []
@@ -83,10 +83,16 @@ def main():
         else:
             prompt = prompt_lesson(ch["topic"], n, recent)
 
-        raw = gemini.generate(model, prompt, provider)
-        posts = gemini.extract_json_array(raw)
+        posts = []
+        for m in models:
+            raw = gemini.generate(m, prompt, provider)
+            posts = gemini.extract_json_array(raw)
+            if posts:
+                print(f"[{key}] model ishladi: {m}")
+                break
+            print(f"[{key}] model bermadi: {m}, keyingisiga o'taman")
         if not posts:
-            print(f"[{key}] Gemini post bermadi")
+            print(f"[{key}] hech bir model post bermadi")
             continue
 
         for p in posts[:n]:

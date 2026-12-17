@@ -1,6 +1,11 @@
 {
   "provider": "openrouter",
-  "model": "z-ai/glm-5.3:free",
+  "model": "google/gemma-4-31b-it:free",
+  "fallback_models": [
+    "openrouter/free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "z-ai/glm-5.3:free"
+  ],
   "posts_per_run": 2,
   "drafts_chat_id": 8506265809,
   "news_feeds": [
