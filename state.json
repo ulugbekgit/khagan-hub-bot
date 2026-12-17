@@ -16,12 +16,22 @@
     "20": {
       "channel": "llm",
       "text": "🔒 RAG (Retrieval-Augmented Generation) tizimlarida vektor bazasidan topilgan chunklar modelga yuborilganda, shaxsiy ma'lumotlar (PII: passport, karta, tel) ham ketishi mumkin.\n\nAmaliy yechim: LLMga context yuborishdan oldin, Python `presidio` yoki `pii-guard` kutubxonalari yordamida matndan PII ni avtomatik aniqlab, `[REDACTED]` belgisi bilan almashtiring.\n\nKod skichi:\n```python\nfrom presidio_analyzer import AnalyzerEngine\nfrom presidio_anonymizer import AnonymizerEngine\nanalyzer = AnalyzerEngine()\nanonymizer = AnonymizerEngine()\nresults = analyzer.analyze(text=chunk, language='en')\nclean_chunk = anonymizer.anonymize(text=chunk, analyzer_results=results).text\n```\n\n⚠️ Bu faqat oddiy filter emas, productionda maxsus PII detection modellarini (BERT-based) ishlatish tavsiya etiladi.\n\n#DataPrivacy #RAGSecurity"
+    },
+    "21": {
+      "channel": "cyber_hub",
+      "text": "Google, FTC bilan $1 milliarda mosaqlashgacha qo‘shmaydi. Bu mosaqlash, online o‘rganishni qog‘ozda xavfsiz qilishni ta'minlash uchun barcha shifoflar va o‘qish markazlarini imkon beradi. FTC, Google xavfsizlik qoidalarini burchakladib, kichik foydalanuvchilar va barcha barcha xavfsizlikni o‘rganish qiyinchiga ko‘ra xavfsizlikni aylanib tugatdi. 📢 #CyberSecurity #Privacy"
+    },
+    "22": {
+      "channel": "cyber_hub",
+      "text": "PHP guruhi 5 xavfsizlikni tozlashdi, kifizilgan ikki kritikal RCE xavfsizliklarini o‘zgarib. Ularning barcha xavfsislari Apache mod_php xizmesi da xavfsiz bo‘lishni xavfsiz qiladi, shuning uchun xavfsiz yerda keltirilgan veb‑saytlar xavfsiz bo‘lishi mumkin. Xavfsizliklar 2003‑2005-yilda kifayet qilinayotgan, ularning zamonaviy izohlar xavfsizliklarni tozlash uchun kerak. 🔧 #WebSecurity #PHP"
     }
   },
   "recent_titles": {
     "cyber_hub": [
       "Cisco ASA/FTD da nol-kunlik zaiflik faol ishlatilmoqda",
-      "Linux yadrosida 'Dirty Wrap' zaifligi: root huquqi va Docker qochish"
+      "Linux yadrosida 'Dirty Wrap' zaifligi: root huquqi va Docker qochish",
+      "Google $1 milliarda FTC mosaqlash",
+      "PHP kritikal RCE xavfsizliklar"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -52,6 +62,22 @@
     "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
     "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
   ]
 }
