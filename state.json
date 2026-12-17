@@ -1,23 +1,6 @@
 {
-  "last_update_id": 0,
-  "pending": {
-    "4": {
-      "channel": "cyber_hub",
-      "text": "Cisco Secure Firewall ASA va FTD dasturiy ta'minotida kritik zaiflik (CVE-2026-131524, CVSS 10.0) aniqlandi. Uzoqdan, parolsiz kirib, kod bajarish yoki qurilmani to'xtatish imkonini beradi. Zaiflik VPN veb-serverida yashirin va hozirgi kunda hujumlarda faol ishlatilmoqda. Cisco yamani chop etdi, darhol yangilash shart."
-    },
-    "5": {
-      "channel": "cyber_hub",
-      "text": "Linux yadrosida yangi 'Dirty Wrap' zaifligi (CVE-2026-145930) ochildi. Bu oddiy foydalanuvchiga tizimda root huquqlarini olishga va Docker konteynerlaridan host tizimiga chiqishga imkon beradi. Xato kTLS modulida yashirin va ko'plab distributsiyalarga ta'sir qiladi. Tizim administratori yamani kuzatib borishi kerak."
-    },
-    "6": {
-      "channel": "ctf",
-      "text": "🔍 Web CTFlarida eng ko'p gapiriladigan xavolardan biri — SQL Injection.\n💡 Asosiy ideya: foydalanuvchi kiritgan ma'lumotni to'g'ri filtrlamaganligida, so'rovga qo'shimcha SQL buyruq qo'shish mumkin.\n🧪 Misol (faqat DVWA/WebGoat kabi ruxsat etilgan labda): login maydoniga `'` kiriting. Agar sahifa \"SQL syntax error\" deb chiqsa, u xavfli bo'lishi mumkin.\n⚠️ Ogohlantirish: faqat o'zingiz egasiz bo'lgan yoki ruxsat berilgan test muhida sinang. Boshqa saytlarda ushbu usuldan foydalanish qonunbiy emas.\n#CTF #WebSecurity"
-    },
-    "7": {
-      "channel": "ctf",
-      "text": "🕵️‍♂️ OSINT CTF vazifalarida \"Google dorking\" juda qulay asbob.\n🔎 Qidiruv operatori misoli: `site:example.com filetype:pdf` — faqat example.com domenidagi PDF fayllarni topadi.\n📂 Boshqa operatorlar: `inurl:`, `intitle:`, `cache:`.\n🧠 Misol: `inurl:admin filetype:log` yordamida ochiq log fayllarni izlash mumkin.\n⚠️ Ogohlantirish: faqat ochiq va ruxsat etilgan ma'lumotlarni qidirng, parol bilan himoyalangan sahillariga kirishga harakat qarmang.\n#OSINT #CTF"
-    }
-  },
+  "last_update_id": 128179180,
+  "pending": {},
   "recent_titles": {
     "cyber_hub": [
       "Cisco ASA/FTD da nol-kunlik zaiflik faol ishlatilmoqda",
