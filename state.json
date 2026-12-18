@@ -24,6 +24,38 @@
     "22": {
       "channel": "cyber_hub",
       "text": "PHP guruhi 5 xavfsizlikni tozlashdi, kifizilgan ikki kritikal RCE xavfsizliklarini o‘zgarib. Ularning barcha xavfsislari Apache mod_php xizmesi da xavfsiz bo‘lishni xavfsiz qiladi, shuning uchun xavfsiz yerda keltirilgan veb‑saytlar xavfsiz bo‘lishi mumkin. Xavfsizliklar 2003‑2005-yilda kifayet qilinayotgan, ularning zamonaviy izohlar xavfsizliklarni tozlash uchun kerak. 🔧 #WebSecurity #PHP"
+    },
+    "23": {
+      "channel": "ctf",
+      "text": "XOR shifrlash CTF da juda uchraydi: `plaintext ^ key = ciphertext`. Agar key matn uzunligidan qisqa bo'lsa, takrorlanadi. `xortool` asbobi key uzunligini topib, ochiq matnni tiklashga yordam beradi.\n\n🛠 Misol: `xortool -x ciphertext.hex -l 8` — 8 baytlik keyni brute-force qiladi.\n⚠️ Faqat ruxsat etilgan challenj/lab fayllarida sinab ko'ring.\n#CryptoCTF #XOR"
+    },
+    "24": {
+      "channel": "ctf",
+      "text": "RAM dump (memory image) ichida o'tgan protsesslar, parollar, tarmoq ulanishlari qoladi. Volatility3 bu standart asbob. Avval profil aniqlanadi, so'ng `pslist`, `netscan` yoki `hashdump` pluginlari ishga tushiriladi.\n\n🛠 Misol: `python3 vol.py -f dump.raw windows.pslist.PsList` — faol protsesslar ro'yxatini chiqaradi.\n⚠️ Faqat o'quv maqsadli (masalan, Magnetodroid, DFIR challenj) dump fayllarida ishlating.\n#Forensics #Volatility"
+    },
+    "25": {
+      "channel": "jobs",
+      "text": "🛠 Amaliy mashq uchun xavfsiz muhit kerak. VirtualBox ichida Kali Linux (ofensiv) va Metasploitable2/VulnHub mashinasi (himoyalangan) ni NAT Network yoki Host-Only Adapter orqali ulang.\n\n💡 Misol: VulnHub'dan 'Basic Pentesting 1' ni yuklab, Kali'dan `nmap -sC -sV 192.168.56.101` skanerlang. Ochilgan portlar (21, 22, 80) va xizmat versiyalarini tahlil qiling.\n\n⚠️ Ogohlantirish: Faqat o'zingizga tegishli/ruxsat etilgan VM larda test qiling. Tashqi tarmoqlarga skanerlamang.\n\n#HomeLab #PentestPractice"
+    },
+    "26": {
+      "channel": "jobs",
+      "text": "🔵 SOC Analyst lavozimida log tahlili savollari tez-tez uchraydi. Event ID 4625 — 'Account failed to log on'. Muhim maydonlar: `Status` (kod), `Logon Type` (turi), `Ip Address`.\n\n💡 Misol: `Status: 0xC000006A` (Parol xato) + `Logon Type: 10` (RDP) + `Ip Address: 192.168.1.50` (ichki IP). Bu — ichki brute-force yoki xato konfiguratsiya.\n\n🛡 Amaliyot: Windows Event Viewer -> Security logida `Filter Current Log` -> 4625 ni qidiring va `Sub Status` kodlarini (0xC0000064, 0xC000006A, 0xC0000234) eslab qoling.\n\n#SOCAnalyst #LogAnalysis"
+    },
+    "27": {
+      "channel": "llm",
+      "text": "LLM javobi to‘g‘ridan-to‘g‘ri veb-sahifaga (DOM) yozilsa, XSS hujumi bo‘ladi. Masalan, model `<img src=x onerror=alert(1)>` qaytarsa va siz `innerHTML` ishlatsangiz — skript ishga tushadi. Himoya: har doim `textContent` yoki xavfsiz sanitizatsiya (DOMPurify) dan foydalaning. ⚠️ Faqat ruxsat etilgan lab muhitida sinab ko‘ring. #LLMSecurity #XSS"
+    },
+    "28": {
+      "channel": "llm",
+      "text": "Hugging Face’dan yuklab olingan model fayli (`.bin`, `.safetensors`) ichida `pickle` orqali zararli kod yashirishi mumkin. Himoya: `safetensors` formatini talab qiling va `transformers` kutubxonasining `trust_remote_code=False` (odatiy) sozlamasini o‘zgartirmang. Masalan: `AutoModel.from_pretrained('user/model', trust_remote_code=False)`. 🛡️ Faqat ishonchli manbalardan foydalaning. #ModelSafety #SupplyChain"
+    },
+    "29": {
+      "channel": "kali",
+      "text": "🔍 Nmap — tarmoqdagi ochiq portlarni aniqlash uchun qulay asbob.\nMisol: `nmap -sV 192.168.1.10` — ushbu buyruq 10-ip manzilda xizmatlar va ularning versiyalarini ko‘rsatadi.\n⚠️ Ogohlantirish: faqat o‘zingizning yoki ruxsat berilgan lab tizimlarida skanlashingiz mumkin!\nSoddaroq variant: `nmap -sn 192.168.1.0/24` (yangi hostlarni topish).\n#KaliLinux #Nmap"
+    },
+    "30": {
+      "channel": "kali",
+      "text": "💡 Bash’da qulay hiya: `sudo !!` — oldingi buyruqni sudo huquqi bilan qayta ishga tushiradi.\nAgar unutmagan holda `apt update` yozgan bo‘lsangiz va xato bersa, `sudo !!` yordamida qaytadan bajaradi.\nBoshqa usul: `Ctrl + R` orqali buyruq tarixidan qidirish mumkin.\nTerminal bilan ishlashni tezlashtiring! 🚀\n#Bash #KaliLinux"
     }
   },
   "recent_titles": {
@@ -35,15 +67,25 @@
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
-      "OSINT: Google Dorking orqali ochiq ma'lumot qidirish"
+      "OSINT: Google Dorking orqali ochiq ma'lumot qidirish",
+      "Crypto CTF: XOR Cipher va `xortool` bilan tahlil",
+      "Forensics: `volatility3` bilan RAM dump tahlili"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
-      "Sertifikatlar va rezyume yaratish"
+      "Sertifikatlar va rezyume yaratish",
+      "Uy laboratoriyasi: VirtualBox + VulnHub",
+      "SOC intervyusi: Windows Event ID 4625 tahlili"
     ],
     "llm": [
       "Prompt Injection: Indirect Injection va himoya",
-      "Ma'lumot sizishini oldini olish: PII redaction va RAG"
+      "Ma'lumot sizishini oldini olish: PII redaction va RAG",
+      "OWASP LLM02: Insecure Output Handling va XSS xavfi",
+      "OWASP LLM05: Supply Chain — Model va Adapter tekshiruvi"
+    ],
+    "kali": [
+      "Nmap bilan portlarni skanlash",
+      "Bash hiylasi: sudo !!"
     ]
   },
   "seen_links": [
