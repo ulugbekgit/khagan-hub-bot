@@ -56,6 +56,30 @@
     "30": {
       "channel": "kali",
       "text": "💡 Bash’da qulay hiya: `sudo !!` — oldingi buyruqni sudo huquqi bilan qayta ishga tushiradi.\nAgar unutmagan holda `apt update` yozgan bo‘lsangiz va xato bersa, `sudo !!` yordamida qaytadan bajaradi.\nBoshqa usul: `Ctrl + R` orqali buyruq tarixidan qidirish mumkin.\nTerminal bilan ishlashni tezlashtiring! 🚀\n#Bash #KaliLinux"
+    },
+    "31": {
+      "channel": "ctf",
+      "text": "SQL injection – kerakli usulda dasturga malumotni osirgichlik qilish.\nMisol: `SELECT * FROM users WHERE id=1 AND password='...'`\n`--` — commented qismi, bu `id=1' OR '1'='1` kabi trick.\nUsul: `id` paramini `1'` bilan o'zgartir, keyin `AND 1=1` yoki `UNION SELECT`.\nHarakat: test qilish, keyin real payload yaratish.\n#SQLi #CTF"
+    },
+    "32": {
+      "channel": "ctf",
+      "text": "Google Dorking – qidiruv uchun advanced search operatorlaridan foydalanish.\nMisol: `site:example.com intitle:\"login\"` — belgilarni qidiradi.\n`filetype:pdf` yoki `inurl:admin` kabi filterlarni birlashtir.\nHarakat: istiqamli ma'lumotni (email, PDF, admin page) topish.\n#OSINT #GoogleDork"
+    },
+    "33": {
+      "channel": "jobs",
+      "text": "Ish beruvchilar 90% holatda ATS (Avtomatik Tizim) dan foydalana. Profilingizda \"SOC Analyst\", \"SIEM\", \"Splunk\", \"MITRE ATT&CK\" kabi aniq kalit so'zlar yo'q bo'lsa, siz filterdan o'tib ketasiz.\nMaslahat: \"Skills\" bo'limiga 50 ta skill yozmasdan, vakansiya tavsiflaridan top 10-15 tasini nusxa oling.\nMisol: \"Windows Server\" o'rniga \"Active Directory Group Policy Management\" deb yozing.\n#LinkedInTips #KiberXavfsizlikKaryerasi"
+    },
+    "34": {
+      "channel": "jobs",
+      "text": "Dastur (program) tanlaganda avval \"Scope\" (doira) ni o'qing. Faqat shu yerda yozilgan domen/IP ga ruxsat etilgan.\nMaslahat: HackerOne yoki Bugcrowd da \"VRP\" (Vulnerability Response Program) belgisi bor dasturlarni tanlang — ular yangi boshlovchilar uchun jahon.\nOgohlantirish: ⚠️ Scope tashqarisidagi test (masalan, staging serverga hujum) — yuridik javobgarlikka tortadi. Faqat ruxsat etilgan lab da amal qiling.\n#BugBounty #EthicalHacking"
+    },
+    "35": {
+      "channel": "kali",
+      "text": "Nmap — eng ko‘p ishlatiladigan port va xizmat skaneridir. `nmap -sV 192.168.1.10` buyori portsizliklarni va qo‘shimcha xizmatlarni aniydi. Oddiy tarzda `nmap -p 80,443 ip` faqat barcha themalarga ochiq portlarni skanlab beradi. Faqat ruxsat etilgan tahlil muhitida foydalaning! 🛡️💻"
+    },
+    "36": {
+      "channel": "kali",
+      "text": "Bashda `sudo !!` buyrug‘i oxirgi bajargan komandani qayta ishga tushuradi. Masalan, `apt install`ni `sudo` bilan chaqirgan bo‘lsangiz, faqat `sudo !!` yozing. Xatolarga tez javob berish va vaqt tahrirolashib kirishga yordam beradi. Faqat shu tizimga ro‘yxatdahoi foydalanuvchilarga xizmat beruvchi komyutlarda ishlatilyapti! 💡🖥️"
     }
   },
   "recent_titles": {
@@ -69,13 +93,17 @@
       "Web CTF: SQL Injection asoslari (faqat lab)",
       "OSINT: Google Dorking orqali ochiq ma'lumot qidirish",
       "Crypto CTF: XOR Cipher va `xortool` bilan tahlil",
-      "Forensics: `volatility3` bilan RAM dump tahlili"
+      "Forensics: `volatility3` bilan RAM dump tahlili",
+      "SQL Injection 🔐",
+      "Google Dorking OSINT 🔍"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
       "Sertifikatlar va rezyume yaratish",
       "Uy laboratoriyasi: VirtualBox + VulnHub",
-      "SOC intervyusi: Windows Event ID 4625 tahlili"
+      "SOC intervyusi: Windows Event ID 4625 tahlili",
+      "LinkedIn: ATS botlarini o'ldiring 🤖",
+      "Bug Bounty: Scope — qonuningiz 📜"
     ],
     "llm": [
       "Prompt Injection: Indirect Injection va himoya",
@@ -84,6 +112,8 @@
       "OWASP LLM05: Supply Chain — Model va Adapter tekshiruvi"
     ],
     "kali": [
+      "Nmap bilan portlarni skanlash",
+      "Bash hiylasi: sudo !!",
       "Nmap bilan portlarni skanlash",
       "Bash hiylasi: sudo !!"
     ]
