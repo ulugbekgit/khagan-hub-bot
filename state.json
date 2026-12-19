@@ -80,6 +80,14 @@
     "36": {
       "channel": "kali",
       "text": "Bashda `sudo !!` buyrug‘i oxirgi bajargan komandani qayta ishga tushuradi. Masalan, `apt install`ni `sudo` bilan chaqirgan bo‘lsangiz, faqat `sudo !!` yozing. Xatolarga tez javob berish va vaqt tahrirolashib kirishga yordam beradi. Faqat shu tizimga ro‘yxatdahoi foydalanuvchilarga xizmat beruvchi komyutlarda ishlatilyapti! 💡🖥️"
+    },
+    "37": {
+      "channel": "jobs",
+      "text": "VirtualBox ni o‘rganingizda installer dan keyin yangi virtual maqola yaratib, internet tezligini o‘ynatmang.\nVulnHub sitesidan ‘Metasploitable2’ yoki ‘OWASP Juice Shop’ image‘ni endirib, VirtualBoxda attach qiling.\nNetwork mode‘ni ‘Host‑Only’ yoki ‘NAT’ ga o‘zgartirganda, soyda xavfsizlik testlarini boshlang.\nMetasploit yoki Burp Suite kabi vositalarni ishlatib, xavfsizlikOpening (exploitation) attempt qiling.\nHar bir muvaffaqiyatliputusanyni belgilab, so'zlar va screenshotlar saqlang. #CyberLab #Practice"
+    },
+    "38": {
+      "channel": "jobs",
+      "text": "Har qanday Bounty programini o'zingizga moslashtirishdan avval, service'sizgi ‘Scope’ (ogohlantirish) qoidlarini to'g'ri o'qib chiqing.\nScope ichidagi ‘in‑scope’ uriqlarni ro'yxatlangangizda, ularning o'hali (URL, API, mobil ilovalar) to'g'ri belgilang.\nScope cheklovlarini (login, password, token) yondirib, ularni test qilishdan zamonaviy bo'ling.\nTestni qo'shimcha, Burp Suite yoki OWASP ZAP kabi vositalar bilan boshlang from qiling, harakatli ҳамкорliklarni log qiling.\nHar bir topilgan xavfsizlikni vendorga tarzda bering, bugungi paytizani wahotga ko'ring. #BugBounty #Security"
     }
   },
   "recent_titles": {
@@ -103,7 +111,9 @@
       "Uy laboratoriyasi: VirtualBox + VulnHub",
       "SOC intervyusi: Windows Event ID 4625 tahlili",
       "LinkedIn: ATS botlarini o'ldiring 🤖",
-      "Bug Bounty: Scope — qonuningiz 📜"
+      "Bug Bounty: Scope — qonuningiz 📜",
+      "VirtualBox + VulnHub: Xavfsizlik labini kurish",
+      "Bug Bounty: Scope — qoningizga tengri"
     ],
     "llm": [
       "Prompt Injection: Indirect Injection va himoya",
