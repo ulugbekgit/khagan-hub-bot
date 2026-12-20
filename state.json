@@ -1,5 +1,5 @@
 {
-  "last_update_id": 128179182,
+  "last_update_id": 128179195,
   "pending": {
     "17": {
       "channel": "jobs",
@@ -61,57 +61,9 @@
       "channel": "ctf",
       "text": "SQL injection – kerakli usulda dasturga malumotni osirgichlik qilish.\nMisol: `SELECT * FROM users WHERE id=1 AND password='...'`\n`--` — commented qismi, bu `id=1' OR '1'='1` kabi trick.\nUsul: `id` paramini `1'` bilan o'zgartir, keyin `AND 1=1` yoki `UNION SELECT`.\nHarakat: test qilish, keyin real payload yaratish.\n#SQLi #CTF"
     },
-    "32": {
-      "channel": "ctf",
-      "text": "Google Dorking – qidiruv uchun advanced search operatorlaridan foydalanish.\nMisol: `site:example.com intitle:\"login\"` — belgilarni qidiradi.\n`filetype:pdf` yoki `inurl:admin` kabi filterlarni birlashtir.\nHarakat: istiqamli ma'lumotni (email, PDF, admin page) topish.\n#OSINT #GoogleDork"
-    },
-    "33": {
-      "channel": "jobs",
-      "text": "Ish beruvchilar 90% holatda ATS (Avtomatik Tizim) dan foydalana. Profilingizda \"SOC Analyst\", \"SIEM\", \"Splunk\", \"MITRE ATT&CK\" kabi aniq kalit so'zlar yo'q bo'lsa, siz filterdan o'tib ketasiz.\nMaslahat: \"Skills\" bo'limiga 50 ta skill yozmasdan, vakansiya tavsiflaridan top 10-15 tasini nusxa oling.\nMisol: \"Windows Server\" o'rniga \"Active Directory Group Policy Management\" deb yozing.\n#LinkedInTips #KiberXavfsizlikKaryerasi"
-    },
-    "34": {
-      "channel": "jobs",
-      "text": "Dastur (program) tanlaganda avval \"Scope\" (doira) ni o'qing. Faqat shu yerda yozilgan domen/IP ga ruxsat etilgan.\nMaslahat: HackerOne yoki Bugcrowd da \"VRP\" (Vulnerability Response Program) belgisi bor dasturlarni tanlang — ular yangi boshlovchilar uchun jahon.\nOgohlantirish: ⚠️ Scope tashqarisidagi test (masalan, staging serverga hujum) — yuridik javobgarlikka tortadi. Faqat ruxsat etilgan lab da amal qiling.\n#BugBounty #EthicalHacking"
-    },
-    "35": {
-      "channel": "kali",
-      "text": "Nmap — eng ko‘p ishlatiladigan port va xizmat skaneridir. `nmap -sV 192.168.1.10` buyori portsizliklarni va qo‘shimcha xizmatlarni aniydi. Oddiy tarzda `nmap -p 80,443 ip` faqat barcha themalarga ochiq portlarni skanlab beradi. Faqat ruxsat etilgan tahlil muhitida foydalaning! 🛡️💻"
-    },
-    "36": {
-      "channel": "kali",
-      "text": "Bashda `sudo !!` buyrug‘i oxirgi bajargan komandani qayta ishga tushuradi. Masalan, `apt install`ni `sudo` bilan chaqirgan bo‘lsangiz, faqat `sudo !!` yozing. Xatolarga tez javob berish va vaqt tahrirolashib kirishga yordam beradi. Faqat shu tizimga ro‘yxatdahoi foydalanuvchilarga xizmat beruvchi komyutlarda ishlatilyapti! 💡🖥️"
-    },
-    "37": {
-      "channel": "jobs",
-      "text": "VirtualBox ni o‘rganingizda installer dan keyin yangi virtual maqola yaratib, internet tezligini o‘ynatmang.\nVulnHub sitesidan ‘Metasploitable2’ yoki ‘OWASP Juice Shop’ image‘ni endirib, VirtualBoxda attach qiling.\nNetwork mode‘ni ‘Host‑Only’ yoki ‘NAT’ ga o‘zgartirganda, soyda xavfsizlik testlarini boshlang.\nMetasploit yoki Burp Suite kabi vositalarni ishlatib, xavfsizlikOpening (exploitation) attempt qiling.\nHar bir muvaffaqiyatliputusanyni belgilab, so'zlar va screenshotlar saqlang. #CyberLab #Practice"
-    },
-    "38": {
-      "channel": "jobs",
-      "text": "Har qanday Bounty programini o'zingizga moslashtirishdan avval, service'sizgi ‘Scope’ (ogohlantirish) qoidlarini to'g'ri o'qib chiqing.\nScope ichidagi ‘in‑scope’ uriqlarni ro'yxatlangangizda, ularning o'hali (URL, API, mobil ilovalar) to'g'ri belgilang.\nScope cheklovlarini (login, password, token) yondirib, ularni test qilishdan zamonaviy bo'ling.\nTestni qo'shimcha, Burp Suite yoki OWASP ZAP kabi vositalar bilan boshlang from qiling, harakatli ҳамкорliklarni log qiling.\nHar bir topilgan xavfsizlikni vendorga tarzda bering, bugungi paytizani wahotga ko'ring. #BugBounty #Security"
-    },
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
-    },
-    "40": {
-      "channel": "jobs",
-      "text": "🕵️‍♂️ Scope aniq belgilash — platformasiga so‘rov, huquqlar va cheklovlarni o‘q co‘ng.\n🔍 Xavfsizlik kodini VirtualBoxda kurib, VulnHubdan sample‑targetlarni ishlatish.\n📝 Har bir topildiysh, to‘liq tarzda write‑up, screenshots va timeline yozib, scope ichidagi cheklovlarni almash.\n🤝 Platformalar (HackerOne, Bugcrowd) bilan kerakli izohlar va muvoqitlarni soddalash.\n#BugBounty #Scope"
-    },
-    "41": {
-      "channel": "kali",
-      "text": "🔍 ffuf — veb serverdagi yashirin papka va fayllarni topish uchun qulay asbob.\n\nMisol (faqat ruxsat etilgan lab uchun):\nffuf -u http://test.lab/FUZZ -w /usr/share/wordlists/dirb/common.txt -mc 200\n\nBu komanda 'FUZZ' o’rnga so’zlashuvdan keladigan nomlarni solishtiradi va 200 kodli sahifalarni ko’rsatadi.\n\n⚠️ Ogohlantirish: faqat o’zingizning yoki ruxsat berilgan tizimlarda ishlatish!\n#ffuf #KaliLinux"
-    },
-    "42": {
-      "channel": "kali",
-      "text": "⌚️ Bash hiylasi: Ctrl+R orqali eski kommandalardan tezdan foydalanish.\n\nTerminalda Ctrl+R bosing, keyin qidirish so’zini kiriting (masalan: 'nmap'). Bash eski buyruqlarni topib beradi. Enter bosib bajaring yoki saqlash uchun qayta bosing.\n\nBu usul uzun kommandalarni qaytadan yozish vaqtini tejaydi.\n\n#Bash #Terminal"
-    },
-    "56": {
-      "channel": "ctf",
-      "text": "CTF'da sizga noma'lum binary fayl berilsa, birinchi qadam — `strings` buyrug'i! 🧐\nU fayl ichidagi barcha o'qiladigan matnlarni chiqaradi:\n`strings topshiriq.bin | grep -i flag`\nBa'zida natija darhol chiqadi: `flag{h3ll0_r3v3rs3}` ✅\nAgar topilmasa — faylni Ghidra'da oching va `main` funksiyasini ko'ring: parolni solishtirish mantig'i ko'pincha aynan shu yerda yashiringan. 🧩\nMashq uchun: `strings` buyrug'ini o'zingiz yozgan oddiy C dasturida sinab ko'ring!\n⚠️ Faqat CTF labida berilgan fayllar ustida ishlang.\n#ReverseEngineering #CTF"
-    },
-    "57": {
-      "channel": "ctf",
-      "text": "Pwn toifasidagi masalalar ko'pincha `nc server 1337` shaklida beriladi — bu dasturga masofadan ulanish degani. 🌐\nTerminalda `nc ctf-server.uz 1337` yozing — va oldingizda masalaning savoli paydo bo'ladi! 📡\nKeyin javobingizni avtomatlashtirish uchun `pwntools` kutubxonasini o'rganing:\n`from pwn import *`\n`io = remote(`ctf-server.uz`, 1337)` — endi `io.sendline()` bilan javob yuborishingiz mumkin. 💡\nMashq: `picoCTF` platformasidagi boshlang'ich pwn masalalaridan boshlang!\n⚠️ Faqat rasmiy CTF platformalari serveriga ulaning.\n#Pwn #CTF"
     }
   },
   "recent_titles": {
