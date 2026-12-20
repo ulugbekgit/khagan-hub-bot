@@ -104,6 +104,14 @@
     "42": {
       "channel": "kali",
       "text": "⌚️ Bash hiylasi: Ctrl+R orqali eski kommandalardan tezdan foydalanish.\n\nTerminalda Ctrl+R bosing, keyin qidirish so’zini kiriting (masalan: 'nmap'). Bash eski buyruqlarni topib beradi. Enter bosib bajaring yoki saqlash uchun qayta bosing.\n\nBu usul uzun kommandalarni qaytadan yozish vaqtini tejaydi.\n\n#Bash #Terminal"
+    },
+    "56": {
+      "channel": "ctf",
+      "text": "CTF'da sizga noma'lum binary fayl berilsa, birinchi qadam — `strings` buyrug'i! 🧐\nU fayl ichidagi barcha o'qiladigan matnlarni chiqaradi:\n`strings topshiriq.bin | grep -i flag`\nBa'zida natija darhol chiqadi: `flag{h3ll0_r3v3rs3}` ✅\nAgar topilmasa — faylni Ghidra'da oching va `main` funksiyasini ko'ring: parolni solishtirish mantig'i ko'pincha aynan shu yerda yashiringan. 🧩\nMashq uchun: `strings` buyrug'ini o'zingiz yozgan oddiy C dasturida sinab ko'ring!\n⚠️ Faqat CTF labida berilgan fayllar ustida ishlang.\n#ReverseEngineering #CTF"
+    },
+    "57": {
+      "channel": "ctf",
+      "text": "Pwn toifasidagi masalalar ko'pincha `nc server 1337` shaklida beriladi — bu dasturga masofadan ulanish degani. 🌐\nTerminalda `nc ctf-server.uz 1337` yozing — va oldingizda masalaning savoli paydo bo'ladi! 📡\nKeyin javobingizni avtomatlashtirish uchun `pwntools` kutubxonasini o'rganing:\n`from pwn import *`\n`io = remote(`ctf-server.uz`, 1337)` — endi `io.sendline()` bilan javob yuborishingiz mumkin. 💡\nMashq: `picoCTF` platformasidagi boshlang'ich pwn masalalaridan boshlang!\n⚠️ Faqat rasmiy CTF platformalari serveriga ulaning.\n#Pwn #CTF"
     }
   },
   "recent_titles": {
@@ -119,7 +127,9 @@
       "Crypto CTF: XOR Cipher va `xortool` bilan tahlil",
       "Forensics: `volatility3` bilan RAM dump tahlili",
       "SQL Injection 🔐",
-      "Google Dorking OSINT 🔍"
+      "Google Dorking OSINT 🔍",
+      "Reverse CTF: `strings` bilan boshlang 🔧",
+      "Pwn: `netcat` bilan masala serveriga ulanish 🖥️"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
