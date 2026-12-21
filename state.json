@@ -64,6 +64,14 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
+    },
+    "72": {
+      "channel": "ctf",
+      "text": "SQL so'rovida parametrlarni to'g'rilash, prepared statements izləndirmaslik. \nKeyingi misol: id=1' OR '1'='1' bilan xavfsizlik kutilganda ko'rib chiqing. \nLabda 'bais' query uzatib, xavfsizligi aniq tekshirilshingiz mumkin. \nMashq uchun 'sleep' so'rovini ishlatib, time-based SQLi tushunishni amalga kirishingiz. \n#SQLi #CTF"
+    },
+    "73": {
+      "channel": "ctf",
+      "text": "Google'ning advanced search operatorlari (site:, filetype:, intitle:) bilan qidiruvni boshlash. \nMisol: site:example.com intitle:password allini izlay, loitlar xavfsizligi test qilish uchun. \nHarakatda 'intext:' va 'inurl:' operatorlari yordamida hujra ma'lumot qidiruvni uzatishingiz mumkin. \nNatijaga ko'ra, aholi ma'lumotlar bo'lsa, ularning xavfsizligini tekshirishga alohida labsiya yuzatib ko'rsating. \n#OSINT #GoogleDork"
     }
   },
   "recent_titles": {
@@ -81,7 +89,9 @@
       "SQL Injection 🔐",
       "Google Dorking OSINT 🔍",
       "Reverse CTF: `strings` bilan boshlang 🔧",
-      "Pwn: `netcat` bilan masala serveriga ulanish 🖥️"
+      "Pwn: `netcat` bilan masala serveriga ulanish 🖥️",
+      "SQL Injection asoslari: SQL so'rovlarini qoidish",
+      "Google Dorking OSINT: Xavfsiz ma'lumot qidiruv"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
