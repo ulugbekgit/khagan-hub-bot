@@ -72,6 +72,14 @@
     "73": {
       "channel": "ctf",
       "text": "Google'ning advanced search operatorlari (site:, filetype:, intitle:) bilan qidiruvni boshlash. \nMisol: site:example.com intitle:password allini izlay, loitlar xavfsizligi test qilish uchun. \nHarakatda 'intext:' va 'inurl:' operatorlari yordamida hujra ma'lumot qidiruvni uzatishingiz mumkin. \nNatijaga ko'ra, aholi ma'lumotlar bo'lsa, ularning xavfsizligini tekshirishga alohida labsiya yuzatib ko'rsating. \n#OSINT #GoogleDork"
+    },
+    "74": {
+      "channel": "ctf",
+      "text": "IDOR (Insecure Direct Object Reference) — bu foydalanuvchi URL'dagi ID raqamini o'zgartirib, boshqalarning ma'lumotiga kirishi. Masalan: `site.com/profile?id=10` ni `id=11` ga o'zgartirib ko'ring. Faqat ruxsat etilgan lablarda tekshiring! ⚠️ #WebSecurity #CTF"
+    },
+    "75": {
+      "channel": "ctf",
+      "text": "Ghidra — bu bepul va kuchli dekompilyator. Faylni yuklab, 'Analyze' tugmasini bossangiz, assembler kodini tushunarli C tiliga o'tkazib beradi. Funksiyalar ichidan 'flag' yoki parol tekshirilgan joyni qidiring. 🛠️ #ReverseEngineering #Ghidra"
     }
   },
   "recent_titles": {
@@ -91,7 +99,9 @@
       "Reverse CTF: `strings` bilan boshlang 🔧",
       "Pwn: `netcat` bilan masala serveriga ulanish 🖥️",
       "SQL Injection asoslari: SQL so'rovlarini qoidish",
-      "Google Dorking OSINT: Xavfsiz ma'lumot qidiruv"
+      "Google Dorking OSINT: Xavfsiz ma'lumot qidiruv",
+      "Web CTF: IDOR zaifligi 🔑",
+      "Reverse: Ghidra bilan tahlil ⚙️"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
