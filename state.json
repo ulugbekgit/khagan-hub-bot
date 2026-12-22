@@ -1,5 +1,5 @@
 {
-  "last_update_id": 128179195,
+  "last_update_id": 128179199,
   "pending": {
     "17": {
       "channel": "jobs",
@@ -64,22 +64,6 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
-    },
-    "72": {
-      "channel": "ctf",
-      "text": "SQL so'rovida parametrlarni to'g'rilash, prepared statements izləndirmaslik. \nKeyingi misol: id=1' OR '1'='1' bilan xavfsizlik kutilganda ko'rib chiqing. \nLabda 'bais' query uzatib, xavfsizligi aniq tekshirilshingiz mumkin. \nMashq uchun 'sleep' so'rovini ishlatib, time-based SQLi tushunishni amalga kirishingiz. \n#SQLi #CTF"
-    },
-    "73": {
-      "channel": "ctf",
-      "text": "Google'ning advanced search operatorlari (site:, filetype:, intitle:) bilan qidiruvni boshlash. \nMisol: site:example.com intitle:password allini izlay, loitlar xavfsizligi test qilish uchun. \nHarakatda 'intext:' va 'inurl:' operatorlari yordamida hujra ma'lumot qidiruvni uzatishingiz mumkin. \nNatijaga ko'ra, aholi ma'lumotlar bo'lsa, ularning xavfsizligini tekshirishga alohida labsiya yuzatib ko'rsating. \n#OSINT #GoogleDork"
-    },
-    "74": {
-      "channel": "ctf",
-      "text": "IDOR (Insecure Direct Object Reference) — bu foydalanuvchi URL'dagi ID raqamini o'zgartirib, boshqalarning ma'lumotiga kirishi. Masalan: `site.com/profile?id=10` ni `id=11` ga o'zgartirib ko'ring. Faqat ruxsat etilgan lablarda tekshiring! ⚠️ #WebSecurity #CTF"
-    },
-    "75": {
-      "channel": "ctf",
-      "text": "Ghidra — bu bepul va kuchli dekompilyator. Faylni yuklab, 'Analyze' tugmasini bossangiz, assembler kodini tushunarli C tiliga o'tkazib beradi. Funksiyalar ichidan 'flag' yoki parol tekshirilgan joyni qidiring. 🛠️ #ReverseEngineering #Ghidra"
     }
   },
   "recent_titles": {
