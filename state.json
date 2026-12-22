@@ -64,6 +64,22 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
+    },
+    "84": {
+      "channel": "cyber_hub",
+      "text": "Hacker, W3Cining HTML validatoridan foydalangan usulga kiripti,\n32 soat o'rtaida xavfsizlik xavfsizligi qilish uchun kirishga muvaffaq bo'ldi.\nUsluga kirishidan keyin ularning password hash'lari o'qib, barcha muvoqitdagi raqamlarni tozalashdi.\n🔐 #KiberXavfsizlik #W3C"
+    },
+    "85": {
+      "channel": "cyber_hub",
+      "text": "Apple iOS va iPadOS yangilanishida CVE‑2026‑145459 ni fix qilingan.\nBu xavfsizlik MobileBackup komponentasida bo'lib, nasliyot yaratilgan SQLite bazasida ishlatilganda istiqosiy kod ishga tushdi.\nFikr Bartolmasa, muvoqitga hali qilish kerak.\n📱 #Apple #iOS"
+    },
+    "86": {
+      "channel": "kali",
+      "text": "Wiresharkda faqat HTTP so‘rov/javoblarini ko‘rish uchun `http` filtrini yozing. \nMasalan: `http.request.method == \"POST\"` — faqat POST so‘rovlarini chiqarib beradi. \nBu parol yuborilayotgan formalarni tez topishga yordam beradi. \n⚠️ Faqat o‘z tarmog‘ingizda yoki ruxsat etilgan labda sinab ko‘ring. \n#Wireshark #TrafficAnalysis"
+    },
+    "87": {
+      "channel": "kali",
+      "text": "Terminalda oldingi buyrug‘ning oxirgi argumentini avtomatik qo‘shish uchun `!$` ishlating. \nMisol: `mkdir /var/www/html/yangi_papka` → `cd !$` — sizni darhol shu papkaga o‘tkazadi. \nUzoq yo‘llar bilan ishlashda vaqt tejaydi va xatolarni kamaytiradi. \n💡 `Esc + .` tugmalari ham shunchaki bajaradi. \n#BashTips #LinuxTerminal"
     }
   },
   "recent_titles": {
@@ -71,7 +87,9 @@
       "Cisco ASA/FTD da nol-kunlik zaiflik faol ishlatilmoqda",
       "Linux yadrosida 'Dirty Wrap' zaifligi: root huquqi va Docker qochish",
       "Google $1 milliarda FTC mosaqlash",
-      "PHP kritikal RCE xavfsizliklar"
+      "PHP kritikal RCE xavfsizliklar",
+      "W3C ma'lumotlar bazasida siyosizlik",
+      "Apple iOSda yangi xavfsizlik"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -111,7 +129,9 @@
       "Nmap bilan portlarni skanlash",
       "Bash hiylasi: sudo !!",
       "ffuf bilan veb fayllarni topish",
-      "Bash: Ctrl+R bilan komandalarni qidirish"
+      "Bash: Ctrl+R bilan komandalarni qidirish",
+      "Wireshark: HTTP trafikni filtrlash",
+      "Bash: `!$` — oxirgi argumentni qayta ishlatish"
     ]
   },
   "seen_links": [
@@ -146,6 +166,22 @@
     "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
     "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
     "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
   ]
 }
