@@ -1,5 +1,5 @@
 {
-  "last_update_id": 128179203,
+  "last_update_id": 128179205,
   "pending": {
     "17": {
       "channel": "jobs",
@@ -64,14 +64,6 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
-    },
-    "96": {
-      "channel": "cyber_hub",
-      "text": "Keng qollaniladigan DNS resolverlarida (BIND, Knot Resolver, PowerDNS Recursor) xavfsizlik xatoligi topildi.\nU tufayli hujumkarlar yalan manzillarni \"tasdiqlangan\" deb qaytarishi mumkin.\nHujum uchun trafni yechib olish shart emas.\nTizim egasi yangilanishlarni o'rnatishi tavsiya etiladi.\n🔒 #DNS #Kiberxavfsizlik"
-    },
-    "97": {
-      "channel": "cyber_hub",
-      "text": "Linux yadrosida bitta kunda 548 ta xavfsizlik zaifligi e'lon qilindi.\nUlarning biridir 14 yoshdagi TUN tarmoq driverning xatosi.\nU ruxsat etiladigan foydalanuvchini yadrola xotirani o'qishga yordam berishi mumkin.\nXavfsizlik yangilanishlari allaqachon chiqildi.\n🐧 #Linux #Xavfsizlik"
     }
   },
   "recent_titles": {
