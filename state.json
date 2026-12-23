@@ -1,5 +1,5 @@
 {
-  "last_update_id": 128179199,
+  "last_update_id": 128179203,
   "pending": {
     "17": {
       "channel": "jobs",
@@ -64,22 +64,6 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
-    },
-    "84": {
-      "channel": "cyber_hub",
-      "text": "Hacker, W3Cining HTML validatoridan foydalangan usulga kiripti,\n32 soat o'rtaida xavfsizlik xavfsizligi qilish uchun kirishga muvaffaq bo'ldi.\nUsluga kirishidan keyin ularning password hash'lari o'qib, barcha muvoqitdagi raqamlarni tozalashdi.\n🔐 #KiberXavfsizlik #W3C"
-    },
-    "85": {
-      "channel": "cyber_hub",
-      "text": "Apple iOS va iPadOS yangilanishida CVE‑2026‑145459 ni fix qilingan.\nBu xavfsizlik MobileBackup komponentasida bo'lib, nasliyot yaratilgan SQLite bazasida ishlatilganda istiqosiy kod ishga tushdi.\nFikr Bartolmasa, muvoqitga hali qilish kerak.\n📱 #Apple #iOS"
-    },
-    "86": {
-      "channel": "kali",
-      "text": "Wiresharkda faqat HTTP so‘rov/javoblarini ko‘rish uchun `http` filtrini yozing. \nMasalan: `http.request.method == \"POST\"` — faqat POST so‘rovlarini chiqarib beradi. \nBu parol yuborilayotgan formalarni tez topishga yordam beradi. \n⚠️ Faqat o‘z tarmog‘ingizda yoki ruxsat etilgan labda sinab ko‘ring. \n#Wireshark #TrafficAnalysis"
-    },
-    "87": {
-      "channel": "kali",
-      "text": "Terminalda oldingi buyrug‘ning oxirgi argumentini avtomatik qo‘shish uchun `!$` ishlating. \nMisol: `mkdir /var/www/html/yangi_papka` → `cd !$` — sizni darhol shu papkaga o‘tkazadi. \nUzoq yo‘llar bilan ishlashda vaqt tejaydi va xatolarni kamaytiradi. \n💡 `Esc + .` tugmalari ham shunchaki bajaradi. \n#BashTips #LinuxTerminal"
     }
   },
   "recent_titles": {
