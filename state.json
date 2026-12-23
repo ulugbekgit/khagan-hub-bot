@@ -64,6 +64,22 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
+    },
+    "102": {
+      "channel": "cyber_hub",
+      "text": "Kiberhujumchilar “WA Sync” nomli yolg’on dastur yordamida kichik va o‘rta bizneslarning WhatsApp akkauntlarini egEgallab olmoqda. Virus brauzer cookie’lari, saqlangan parollar va sessiya ma’lumotlarini o‘g‘irib, bu orqali mijozlarga yolg’on hisob-fakturalar yuborilmoqda. Asosiy hujum markazi Osiyo-Pasifik mintaqasi bo‘lib, sessiya qoidirish (session hijacking) yangi oqibatga uchradi. 🛡️ #WhatsAppXavfsizligi #BiznesXavfsizligi"
+    },
+    "103": {
+      "channel": "cyber_hub",
+      "text": "Grafana monitoring tizimida topilgan kritikal SQL injektsiya zaifligi faqat dashboarni ko’rish huquqiga ega “Viewer” roli uchun ham kod bajarish (RCE) imkonini beradi. Bu xato serverni cho’kishiga va to’liq egEgallashga olib kelishi mumkin. Barcha Grafana versiyalari (11.0, 10.4, 9.5 va undan past) d’bl yuklab yangilanishi shart. ⚠️ #Grafana #ServerXavfsizligi"
+    },
+    "104": {
+      "channel": "llm",
+      "text": "🔍 Prompt injection — xavfli usulda ma'lumotni yukunlashadi.\nIndirect injection — xavfli promptni o'zgarish orqali modelga jahoniy malumot berish.\n📌 Uchunchi maslahat: Promptni tozalash, user-supplied kirishlarni tekshir, uning natijasini tekshir.\n💡 Modelni ajoyib usulda tijorat qilish, third‑party adapterlarni tekshir.\n#PromptInjection #XavfliAI"
+    },
+    "105": {
+      "channel": "llm",
+      "text": "🛡️ PII (Personally Identifiable Information) — ma'lumotlarni xavfli usulda ochirmaslik kerak.\nRAG (Retrieval‑Augmented Generation) yordamida xavfsiz ma'lumotlarni filtering qilish mumkin.\n📌 Asbob: Barcha shaxsiy ma'lumotlarni PII redaction algoritmlari bilan olib tashlash, va RAG orqali tomondan keluvchi ma'lumotlarni tekshir.\n💡 XSS (Cross‑Site Scripting) xavfi — natija chiqarishda HTML kodni tozalash, user‑generated matnni escape qilish.\n#PIIRedaction #RAFSecurity"
     }
   },
   "recent_titles": {
@@ -75,7 +91,9 @@
       "W3C ma'lumotlar bazasida siyosizlik",
       "Apple iOSda yangi xavfsizlik",
       "DNS resolverlarida xavfsizlik xatoligi",
-      "Linux yadrosida 548 zaiflik topildi"
+      "Linux yadrosida 548 zaiflik topildi",
+      "WhatsApp Web sessiyalarni o‘g‘irlovchi “WA Sync” virusi",
+      "Grafanada kritikal zaiflik: “Viewer” roli RCE ga yo‘l qo‘ydi"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -107,7 +125,9 @@
       "Prompt Injection: Indirect Injection va himoya",
       "Ma'lumot sizishini oldini olish: PII redaction va RAG",
       "OWASP LLM02: Insecure Output Handling va XSS xavfi",
-      "OWASP LLM05: Supply Chain — Model va Adapter tekshiruvi"
+      "OWASP LLM05: Supply Chain — Model va Adapter tekshiruvi",
+      "Prompt Injection – Kirishga O'qish",
+      "PII Redaction va RAG – Xavfni Taklif Etish"
     ],
     "kali": [
       "Nmap bilan portlarni skanlash",
@@ -181,6 +201,15 @@
     "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
     "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
     "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+    "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
   ]
 }
