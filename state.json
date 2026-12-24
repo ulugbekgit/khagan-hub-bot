@@ -1,5 +1,5 @@
 {
-  "last_update_id": 128179205,
+  "last_update_id": 128179209,
   "pending": {
     "17": {
       "channel": "jobs",
@@ -64,22 +64,6 @@
     "39": {
       "channel": "jobs",
       "text": "🔐 Sertifikatlar: Security+ — asos, OSCP — palms, CISSP — supervisorka.\n📄 Resume: Xavfsizlik uchun eng muhim skillsni, lab experience va certifikatlarni qoshing.\n🛠️ Amaliy obserni VirtualBox + VulnHubda surg‘utin, maqsadli xavfsizlik kodini test eting.\n🚀 Kichik vazifalar bilan boshlang, keyin kichik proflar keltirib, HR‑friendly formatda yig‘ing.\n#KiberXavfsizlik #Certification"
-    },
-    "102": {
-      "channel": "cyber_hub",
-      "text": "Kiberhujumchilar “WA Sync” nomli yolg’on dastur yordamida kichik va o‘rta bizneslarning WhatsApp akkauntlarini egEgallab olmoqda. Virus brauzer cookie’lari, saqlangan parollar va sessiya ma’lumotlarini o‘g‘irib, bu orqali mijozlarga yolg’on hisob-fakturalar yuborilmoqda. Asosiy hujum markazi Osiyo-Pasifik mintaqasi bo‘lib, sessiya qoidirish (session hijacking) yangi oqibatga uchradi. 🛡️ #WhatsAppXavfsizligi #BiznesXavfsizligi"
-    },
-    "103": {
-      "channel": "cyber_hub",
-      "text": "Grafana monitoring tizimida topilgan kritikal SQL injektsiya zaifligi faqat dashboarni ko’rish huquqiga ega “Viewer” roli uchun ham kod bajarish (RCE) imkonini beradi. Bu xato serverni cho’kishiga va to’liq egEgallashga olib kelishi mumkin. Barcha Grafana versiyalari (11.0, 10.4, 9.5 va undan past) d’bl yuklab yangilanishi shart. ⚠️ #Grafana #ServerXavfsizligi"
-    },
-    "104": {
-      "channel": "llm",
-      "text": "🔍 Prompt injection — xavfli usulda ma'lumotni yukunlashadi.\nIndirect injection — xavfli promptni o'zgarish orqali modelga jahoniy malumot berish.\n📌 Uchunchi maslahat: Promptni tozalash, user-supplied kirishlarni tekshir, uning natijasini tekshir.\n💡 Modelni ajoyib usulda tijorat qilish, third‑party adapterlarni tekshir.\n#PromptInjection #XavfliAI"
-    },
-    "105": {
-      "channel": "llm",
-      "text": "🛡️ PII (Personally Identifiable Information) — ma'lumotlarni xavfli usulda ochirmaslik kerak.\nRAG (Retrieval‑Augmented Generation) yordamida xavfsiz ma'lumotlarni filtering qilish mumkin.\n📌 Asbob: Barcha shaxsiy ma'lumotlarni PII redaction algoritmlari bilan olib tashlash, va RAG orqali tomondan keluvchi ma'lumotlarni tekshir.\n💡 XSS (Cross‑Site Scripting) xavfi — natija chiqarishda HTML kodni tozalash, user‑generated matnni escape qilish.\n#PIIRedaction #RAFSecurity"
     }
   },
   "recent_titles": {
