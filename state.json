@@ -88,6 +88,22 @@
     "119": {
       "channel": "kali",
       "text": "🕵️ ffuf yordamida Sizning kerakli veb fayllarni (login, config, backup) topishing.\nffuf -u https://example.com/FUZZ -w /path/to/wordlist.txt -e php,asp,html – har bir FUZZ uchda so'rovni izlaydi.\nNatijada 200,301,403 holatlar ko'rsatiladi, shu bilan kerakli fayllarni aniq ravishda topishing.\nMisol: /admin, /backup, /config.php kabi fayllarni tekshirish, ularning huquqini tekshirib, kerak bo'lsa o'zgaring.\n#websecurity #osint"
+    },
+    "120": {
+      "channel": "ctf",
+      "text": "🟢 Web CTF: XSS (Cross-Site Scripting) labsi – barcha XSS turlarini o'rganingiz.\n1. `index.html` dosyasiga `<script>alert('XSS')</script>` qo'ying.\n2. Binosida `?page=profile&user=<svg onload=alert(1)>` formatidagi so'rovni tekshiring.\n3. `Content‑Security‑Policy` header qo'shiring, keyin payload sifatida `javascript:` yoki `data:` schematizarlashtilarini test qiling.\n4. #CTF #WebSecurity"
+    },
+    "121": {
+      "channel": "ctf",
+      "text": "🔐 Crypto CTF: AES‑256 Cipher natijalari – OpenSSL bilan qirilib turishni o'rganingiz.\n`openssl enc -aes-256-cbc -in flag.txt -out flag.enc -k secretkey` -shifirlash uchun buyruq buyuvchan.\n`openssl enc -d -aes-256-cbc -in flag.enc -out flag.txt -k secretkey` -decifr qilish.\n5. `openssl rand -hex 32` - random 256‑bit atroq generatsiz.\n#CTF #Crypto"
+    },
+    "122": {
+      "channel": "llm",
+      "text": "🤖 Prompt injection – xatiriy ta'siriylik qilganda, LLM sizga istalgan matn chiqaradi.\nIndirect injection (jailbreak) - xatirgan promptni dastur orqali uzgurlashtiradi.\nMisol: “Sizg'izga xavfsizlik kodini yoz” degan so'rovni qoldirganda, LLM xavfsizlikni o'zgaradi.\nAstro, promptni to'g'ri sanitize qilish, foydalanuvchi kiritishini cheklash, va ajablan filtrilarni ishlatish kerak.\n#PromptInjection #Xavfsizlik"
+    },
+    "123": {
+      "channel": "llm",
+      "text": "📄 LLM sifatida ishlatiladigan ma'lumotlar often PII (personnal info) va mu'tabar kodlar satirishida ko'rsatilishi mumkin.\nPII redaction – dasturda so'zingizdagi rejalashtirish, e‑mail, telefon raqami, va innoyatlarni yashirish uchun muvoqoaqot bo'lishi kerak.\nRetrieval‑Augmented Generation (RAG) – ajablan kodlar va vectordagi ma'lumotlardan hazirlanadigan jawoblardan PII chiqarilmasligini ta'minlaydi.\nOddiy maslahat: foydalanuvchi kiritishidan PIIni tahlil qilish, muvoqoaqotlanuvchi fildingizni ishlatish, va ajablari bilan RAGni cheklash.\n#PIIRedaction #RAG"
     }
   },
   "recent_titles": {
@@ -115,7 +131,9 @@
       "SQL Injection asoslari: SQL so'rovlarini qoidish",
       "Google Dorking OSINT: Xavfsiz ma'lumot qidiruv",
       "Web CTF: IDOR zaifligi 🔑",
-      "Reverse: Ghidra bilan tahlil ⚙️"
+      "Reverse: Ghidra bilan tahlil ⚙️",
+      "Web XSS CTF Lab",
+      "AES Crypto CTF Lab"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
@@ -137,7 +155,9 @@
       "Prompt Injection – Kirishga O'qish",
       "PII Redaction va RAG – Xavfni Taklif Etish",
       "LLM01: Prompt Injection — Direct Attack",
-      "LLM06: Sensitive Information Disclosure"
+      "LLM06: Sensitive Information Disclosure",
+      "Prompt Injection – Kirishga O'qish",
+      "Ma'lumot sizishini oldini olish: PII redaction va RAG"
     ],
     "kali": [
       "Nmap bilan portlarni skanlash",
