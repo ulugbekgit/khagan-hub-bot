@@ -80,6 +80,14 @@
     "117": {
       "channel": "kali",
       "text": "🕵️‍♂️ ffuf -u http://target.com/FUZZ -w wordlist.txt -e php,asp,html -mc 200 -t 50. Bu yerda ffuf bilan serverda mavjud veb fayllarni tahrirlaymiz. -w fayllarni to'g'rilash, -e fayllarni uzatish kerak. Har bir 200 status kodini ko'rsatadi, shu bilan xavfsizlik kodlarini topish mumkin. #ffuf #websecurity"
+    },
+    "118": {
+      "channel": "kali",
+      "text": "🔍 Nmap bilan Sizning mahalliy Linux komp'yuteringizdagi portlarni skanlash.\nnmap -sS -p- 192.168.1.0/24 – bu reposekni bajaradi, faqat Sizga yetilgan tarmoqlar uchun.\nHar bir ochiq port 10000 oralig'ida ko'rsatilishi, xizmatlar va xavfsizlik kodlari aniqcha aniq.\nMavzu: Portlarni aniq chatirmoq yoki bloklash uchun kerak bo'lsa, ssh -p 22 sshd_portni o'zgartirishingiz mumkin.\n#cybersecurity #pentest"
+    },
+    "119": {
+      "channel": "kali",
+      "text": "🕵️ ffuf yordamida Sizning kerakli veb fayllarni (login, config, backup) topishing.\nffuf -u https://example.com/FUZZ -w /path/to/wordlist.txt -e php,asp,html – har bir FUZZ uchda so'rovni izlaydi.\nNatijada 200,301,403 holatlar ko'rsatiladi, shu bilan kerakli fayllarni aniq ravishda topishing.\nMisol: /admin, /backup, /config.php kabi fayllarni tekshirish, ularning huquqini tekshirib, kerak bo'lsa o'zgaring.\n#websecurity #osint"
     }
   },
   "recent_titles": {
@@ -140,6 +148,8 @@
       "Bash: Ctrl+R bilan komandalarni qidirish",
       "Wireshark: HTTP trafikni filtrlash",
       "Bash: `!$` — oxirgi argumentni qayta ishlatish",
+      "Nmap bilan portlarni skanlash",
+      "ffuf bilan veb fayllarni topish",
       "Nmap bilan portlarni skanlash",
       "ffuf bilan veb fayllarni topish"
     ]
