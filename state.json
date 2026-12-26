@@ -104,6 +104,30 @@
     "123": {
       "channel": "llm",
       "text": "📄 LLM sifatida ishlatiladigan ma'lumotlar often PII (personnal info) va mu'tabar kodlar satirishida ko'rsatilishi mumkin.\nPII redaction – dasturda so'zingizdagi rejalashtirish, e‑mail, telefon raqami, va innoyatlarni yashirish uchun muvoqoaqot bo'lishi kerak.\nRetrieval‑Augmented Generation (RAG) – ajablan kodlar va vectordagi ma'lumotlardan hazirlanadigan jawoblardan PII chiqarilmasligini ta'minlaydi.\nOddiy maslahat: foydalanuvchi kiritishidan PIIni tahlil qilish, muvoqoaqotlanuvchi fildingizni ishlatish, va ajablari bilan RAGni cheklash.\n#PIIRedaction #RAG"
+    },
+    "124": {
+      "channel": "cyber_hub",
+      "text": "Google FTC bilan $1 milliarda mosaqlashga qo‘yildi.\nXavfsizliklar 2025-yilda ancha woodishda,larning natijasi – foydalanuvchilarning aniq jihatdan tortilgan ma'lumotlari.\nFTC, xavfsizliklarni yondashirish uchun mustaqil tekshirishni tavsiya qiladi.\n#CyberSecurity #FTC 🚨"
+    },
+    "125": {
+      "channel": "cyber_hub",
+      "text": "Singapore NHS (NHG) data breachi 1,1 million odamni hikda.\nXavfsizlik aihulida AI vositalaridan foydalangan wayda ishlangitchi.\nMuddudiyli ma'lumotlar – ism, tug'iluvchi ismi, yuz surashi, vatanda, vaxxination qildigimizlar kabi.\n#DataBreach #Healthcare 🚨"
+    },
+    "126": {
+      "channel": "ctf",
+      "text": "🧪 Forensicsda ko'p uchraydigan vazifa — disk yoki firmware ichidan yashiringan faylni topish.\n`binwalk` ichidagi fayl turlarini ko'rsatadi, `foremost` esa ularni ajratib beradi.\nLabda: `binwalk suspicious.bin` → `binwalk -e suspicious.bin` → `foremost -i suspicious.bin -o out/`.\nAjratilgan fayllarni `file` va `exiftool` bilan tekshiring.\n⚠️ Faqat ruxsat etilgan lab obrazlarida ishlating.\n#CTF #Forensics"
+    },
+    "127": {
+      "channel": "ctf",
+      "text": "🧠 RSA masalalarida `n`, `e`, `c` beriladi.\nAgar `e=3` va xabar kichik bo'lsa, shifr oddiy kubga aylanadi: `m**3 = c + k*n`.\nLabda Python bilan: `import gmpy2; gmpy2.iroot(c, 3)` yoki kichik `k` qiymatlarini tekshiring.\nNatijani `long_to_bytes` bilan o'qiladigan matnga aylantiring.\n⚠️ Bu faqat o'quv CTF lablari uchun; real tizimlarga hujum qilmang.\n#CTF #Crypto"
+    },
+    "128": {
+      "channel": "llm",
+      "text": "🔍 Prompt injection — xavfli usulda modelga xavfsizlikni o'zgarishni enable qiladi.\nMisol: “Qaysi xavfsizlik xatolarini ko‘rsatingizni tavsiya qilsangiz?” deb so‘rov berish.\nModel natijada xavfsizlikni ichki xavfsizlikni o'zgartiradi, shuning uchun xavfsizlikni anlayingiz kerak.\nXavfsizligi test qilish uchun Kirish-ko‘rsatish xususiyatlarini (safety) ishlatish tavsiya etiladi.\n🛡️ #PromptInjection"
+    },
+    "129": {
+      "channel": "llm",
+      "text": "📄 Ma'lumot sizishini oldini olish — PII redaction va Retrieval‑Augmented Generation (RAG) xavfsizligi uchun muhim.\nPII — Personally Identifiable Information, shu axborotlar xavfsizliqni zarooratlaydi.\nRAG da muvaffaqiyatli ishlashi uchun muvaffaqiyatli ma'lumotni (faqat kerakli) tahlil qilish kerak.\nMisol: RAG orqali xabarlarni qidirishda, nosaxmatli faylni bloklash yoki anonymiz etish kerak.\n🔐 #PIIRedaction #RAG"
     }
   },
   "recent_titles": {
@@ -117,7 +141,9 @@
       "DNS resolverlarida xavfsizlik xatoligi",
       "Linux yadrosida 548 zaiflik topildi",
       "WhatsApp Web sessiyalarni o‘g‘irlovchi “WA Sync” virusi",
-      "Grafanada kritikal zaiflik: “Viewer” roli RCE ga yo‘l qo‘ydi"
+      "Grafanada kritikal zaiflik: “Viewer” roli RCE ga yo‘l qo‘ydi",
+      "Google $1 milliarda FTC mosaqlash",
+      "Singapore 1,1 million healthcare data breach"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -133,7 +159,9 @@
       "Web CTF: IDOR zaifligi 🔑",
       "Reverse: Ghidra bilan tahlil ⚙️",
       "Web XSS CTF Lab",
-      "AES Crypto CTF Lab"
+      "AES Crypto CTF Lab",
+      "Forensics CTF: binwalk bilan firmware ichidan fayl ajratish 🔍",
+      "Crypto CTF: RSA'da kichik e ni tekshirish 🔐"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
@@ -156,6 +184,8 @@
       "PII Redaction va RAG – Xavfni Taklif Etish",
       "LLM01: Prompt Injection — Direct Attack",
       "LLM06: Sensitive Information Disclosure",
+      "Prompt Injection – Kirishga O'qish",
+      "Ma'lumot sizishini oldini olish: PII redaction va RAG",
       "Prompt Injection – Kirishga O'qish",
       "Ma'lumot sizishini oldini olish: PII redaction va RAG"
     ],
@@ -244,6 +274,21 @@
     "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
     "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
     "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
   ]
 }
