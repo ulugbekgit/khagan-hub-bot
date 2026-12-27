@@ -136,6 +136,14 @@
     "131": {
       "channel": "llm",
       "text": "🛡️ Ma'lumot sizishini (PII) oldirish – xavfli ma'lumotlarni yashirish. \nPII redaction: nos, telefon, emailyo ohsirlash. \nRAG (Retrieval Augmented Generation) – xavfsiz ma'lumotni kirish, modelni to'g'ri tarzda ishlatish. \nMisol: dastur foydalanuvchi ma'lumotlarini ochmaslik uchun FLORENTS algoritmi. \nIllustrasiya: https://example.com/illustration.png \n#PIIRedaction #RAIG"
+    },
+    "132": {
+      "channel": "llm",
+      "text": "🤖 Prompt injection – AI modelga xavfsizlik xavfi, xavfsiz kod yozishda muammo. 🏴‍☠️ Xavfsizlik xavfini ko'rishga o'qish, dasturchilar uchun oddiyga ko'proq doimiy. 🔍 Qaysi prompt elementlari xavfsizligi uchun ehtiyot qilish kerak? Misol: foydalanuvchi so'rovida himoyat etish. 📌 #PromptInjection #AIXavfsizlik"
+    },
+    "133": {
+      "channel": "llm",
+      "text": "🔐 Ma'lumot sizishini oldini olish – PII redaction va Retrieval‑Augmented Generation (RAG) yordamida xavfsiz. 🧹 PII ni tozalash, xavfsiz ma'lumotlarni AI modelga berish orqali xavfsizlikni taklif etish mumkin. 📊 RAG orqali xavfsiz ma'lumotni avtomatik izlash, shu bilan dasturchilar xavfsizlikni tekshiradi. 🛡️ #PIIRedaction #RAXavfsizlik"
     }
   },
   "recent_titles": {
@@ -197,7 +205,9 @@
       "Prompt Injection – Kirishga O'qish",
       "Ma'lumot sizishini oldini olish: PII redaction va RAG",
       "Prompt Injection – Kirishga O'qish",
-      "Ma'lumot sizishini oldini olish: PII redaction va RAG"
+      "Ma'lumot sizishini oldini olish: PII redaction va RAG",
+      "Prompt Injection – O'qish O'zgarishlari",
+      "Ma'lumotlar: PII Redaction va RAG"
     ],
     "kali": [
       "Nmap bilan portlarni skanlash",
