@@ -144,6 +144,14 @@
     "133": {
       "channel": "llm",
       "text": "🔐 Ma'lumot sizishini oldini olish – PII redaction va Retrieval‑Augmented Generation (RAG) yordamida xavfsiz. 🧹 PII ni tozalash, xavfsiz ma'lumotlarni AI modelga berish orqali xavfsizlikni taklif etish mumkin. 📊 RAG orqali xavfsiz ma'lumotni avtomatik izlash, shu bilan dasturchilar xavfsizlikni tekshiradi. 🛡️ #PIIRedaction #RAXavfsizlik"
+    },
+    "134": {
+      "channel": "kali",
+      "text": "🔐 Hashcat — parol xeshlarini tiklash/sinash vositasi (faqat o'z labingizda!)\nMisol: `hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt`\n`-m 0` — MD5 xesh turi, `-a 0` — lug'at hujumi (dictionary attack).\nNatijani ko'rish: `hashcat -m 0 hash.txt --show`\nBoshqa turlar: `-m 1000` — NTLM, `-m 1800` — sha512crypt.\n⚠️ Faqat o'zingizga tegishli xesh yoki ruxsat berilgan labda sinang.\n#hashcat #kali"
+    },
+    "135": {
+      "channel": "kali",
+      "text": "🛡️ Metasploit — modulni topish va xavfsiz tekshirish\n`msfconsole -q` bilan boshlang, keyin:\n`search type:exploit smb` — mos modullarni qidirish\n`use auxiliary/scanner/smb/smb_version` — skaner modulini tanlash\n`set RHOSTS 192.168.56.10` — nishon manzilini kiritish\n`show options` — sozlamalarni ko'rish, `check` — zaiflikni exploit qilmasdan tekshirish.\n⚠️ Faqat o'z VM/labingizda va yozma ruxsat bilan ishlating.\n#metasploit #pentest"
     }
   },
   "recent_titles": {
@@ -221,7 +229,9 @@
       "Nmap bilan portlarni skanlash",
       "ffuf bilan veb fayllarni topish",
       "Nmap bilan portlarni skanlash",
-      "ffuf bilan veb fayllarni topish"
+      "ffuf bilan veb fayllarni topish",
+      "Hashcat: xeshlarni lug'at bilan sinash",
+      "Metasploit: modul qidirish va check qilish"
     ]
   },
   "seen_links": [
