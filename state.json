@@ -152,6 +152,14 @@
     "135": {
       "channel": "kali",
       "text": "🛡️ Metasploit — modulni topish va xavfsiz tekshirish\n`msfconsole -q` bilan boshlang, keyin:\n`search type:exploit smb` — mos modullarni qidirish\n`use auxiliary/scanner/smb/smb_version` — skaner modulini tanlash\n`set RHOSTS 192.168.56.10` — nishon manzilini kiritish\n`show options` — sozlamalarni ko'rish, `check` — zaiflikni exploit qilmasdan tekshirish.\n⚠️ Faqat o'z VM/labingizda va yozma ruxsat bilan ishlating.\n#metasploit #pentest"
+    },
+    "136": {
+      "channel": "kali",
+      "text": "🔍 Nmap - tipik Linux pentest uchun, xavfli xizimlar uchun qo'llaniladi.\n`nmap -sS 10.0.0.5` — TCP SYN skan, xavfsizlik testlarini boshlash uchun.\n`nmap -sV 192.168.1.0/24` — Portlarni skan qilib, kerakli servislar va ularning bersionlarini ko'rsatadi.\n`nmap --script vuln 10.0.0.0/8` — Barcha xavfsizlik skriptlarini ishlatib, hujra xavflarini topishga yordam beradi.\n#Nmap #Pentest"
+    },
+    "137": {
+      "channel": "kali",
+      "text": "💡 Bashda Ctrl+R — ikkinchi harflarni orqali azonlamani qidirish uchun ishlatiladi.\nhistory - pasti buyurli komandalar ro'yxatini ko'rsatadi, undan qidiruvni boshlash mumkin.\nQidiruvni boshlash uchun Ctrl+R bosing, keyin izlashingizni yozib kiring, Enter bosing.\nShuningdek, !$ - oxirgi argumentni qayta ishlatish uchun yordam beradi, misol: ls -l !$ → ls -l /path/to/file.\n#Bash #Terminal"
     }
   },
   "recent_titles": {
@@ -231,7 +239,9 @@
       "Nmap bilan portlarni skanlash",
       "ffuf bilan veb fayllarni topish",
       "Hashcat: xeshlarni lug'at bilan sinash",
-      "Metasploit: modul qidirish va check qilish"
+      "Metasploit: modul qidirish va check qilish",
+      "Nmap bilan portlarni skanlash",
+      "Bash: Ctrl+R bilan komandalarni qidirish"
     ]
   },
   "seen_links": [
