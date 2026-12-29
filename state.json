@@ -160,6 +160,22 @@
     "137": {
       "channel": "kali",
       "text": "💡 Bashda Ctrl+R — ikkinchi harflarni orqali azonlamani qidirish uchun ishlatiladi.\nhistory - pasti buyurli komandalar ro'yxatini ko'rsatadi, undan qidiruvni boshlash mumkin.\nQidiruvni boshlash uchun Ctrl+R bosing, keyin izlashingizni yozib kiring, Enter bosing.\nShuningdek, !$ - oxirgi argumentni qayta ishlatish uchun yordam beradi, misol: ls -l !$ → ls -l /path/to/file.\n#Bash #Terminal"
+    },
+    "138": {
+      "channel": "jobs",
+      "text": "Maosh so'raganda “bozor narxi shunaqa” deyish yetarli emas — raqamni 3 manba bilan asoslang: O'zbekiston vakansiyalari, xalqaro remote e'lonlar va tanishlardan anonim ma'lumot. 💡\nMisol: e'londa 8–12 mln so'm ko'rsatilgan. Sizda Security+ va 6 oylik SOC lab tajribasi bor — 10 mln so'rang va “alert triage qilganman, 4625 hodisalarini tahlil qildim” deb asoslang. 📊\nBirinchi raqamni o'zingiz aytmang: “Sizning byudjetingiz qancha?” deb so'rang. 🤝\nMaoshdan tashqari o'qish byudjeti, remote kunlar va sertifikat to'lovini ham kelishib oling. ✅\n#Karyera #Maosh"
+    },
+    "139": {
+      "channel": "jobs",
+      "text": "OSCP — amaliy imtihon: 24 soat ichida bir nechta mashina va Active Directory. Vaqtni oldindan bo'ling, aks holda bitta mashinada qolib ketasiz. ⏱️\nMisol reja: 12 soat mashinalar, 4 soat AD, 4 soat yozma hisobot va 2 soat zaxira. Har mashinaga 2–3 soatdan ortiq vaqt sarflamang. 🧭\nHar topilgan qadamni darhol qayd eting: ekran, buyruq va xulosa — hisobot uchun. Keyin eslab qolishga vaqt ketmaydi. 📝\nFaqat ruxsat etilgan labda mashq qiling va imtihon qoidalariga qat'iy rioya qiling. Omad! 🚀\n#OSCP #Kiberxavfsizlik"
+    },
+    "140": {
+      "channel": "kali",
+      "text": "🔍 Wiresharkni o‘rganish: `Ctrl+E` — yangi capture boshlash.\n`http.request.method == \"GET\"` — faqat GET so‘rovlarini ko‘rsatadi.\n`ip.addr == 192.168.1.10` — bitta muvoqital sunucini tanlash.\nFiltererni belgilar bo‘yicha: `frame contains \"Authorization\"` — headerlarni qidirish.\n📊 natija: http GET so‘rovlarida token, cookie, va referer ma'lumotlari ko‘rsatiladi. #NetworkSecurity #Wireshark"
+    },
+    "141": {
+      "channel": "kali",
+      "text": "🚀 Nmap bilan service banner (banner grabbing) — `nmap -sV -p 22,80,443 <IP>`.\n`-sV` — service versionni izlash, `‑p` — belgilarni tanlash.\n`--script http-title` — http sahifalarini tahlil qilish.\nnmap -sV -p 80 10.0.0.5 — port 80da HTTP bannerni olish.\n📌 natija: servis nima (Apache/2.4.41) — xavfsizlik testlari uchun muhim. #Pentest #Nmap"
     }
   },
   "recent_titles": {
@@ -205,7 +221,9 @@
       "VirtualBox + VulnHub: Xavfsizlik labini kurish",
       "Bug Bounty: Scope — qoningizga tengri",
       "Sertifikatlar va rezyume: Qanday boshlayman?",
-      "Bug Bounty: Scope — meningizga tengri!"
+      "Bug Bounty: Scope — meningizga tengri!",
+      "Maosh muzokarasi: raqamni asoslash 🎯",
+      "OSCP imtihoni: 24 soatni qanday bo'lish 🧠"
     ],
     "llm": [
       "Prompt Injection: Indirect Injection va himoya",
@@ -241,7 +259,9 @@
       "Hashcat: xeshlarni lug'at bilan sinash",
       "Metasploit: modul qidirish va check qilish",
       "Nmap bilan portlarni skanlash",
-      "Bash: Ctrl+R bilan komandalarni qidirish"
+      "Bash: Ctrl+R bilan komandalarni qidirish",
+      "Wiresharkda HTTP filtri va requestlarni izlash",
+      "Nmap bilan service banner olish"
     ]
   },
   "seen_links": [
