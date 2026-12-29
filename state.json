@@ -176,6 +176,30 @@
     "141": {
       "channel": "kali",
       "text": "🚀 Nmap bilan service banner (banner grabbing) — `nmap -sV -p 22,80,443 <IP>`.\n`-sV` — service versionni izlash, `‑p` — belgilarni tanlash.\n`--script http-title` — http sahifalarini tahlil qilish.\nnmap -sV -p 80 10.0.0.5 — port 80da HTTP bannerni olish.\n📌 natija: servis nima (Apache/2.4.41) — xavfsizlik testlari uchun muhim. #Pentest #Nmap"
+    },
+    "142": {
+      "channel": "cyber_hub",
+      "text": "ByteDance-ning ochiq manbali UI-TARS agentida CVSS 10.0 ballli zaiflik topildi. Bu xatolik tufayli parolsiz buyruq bajarish mumkin. Hozir hakerlar ularni faol ishlatmoqda. Dasturchilar tizimlarni darhol yangilashi kerak. ⚠️ #kiberxavfsizlik #AI"
+    },
+    "143": {
+      "channel": "cyber_hub",
+      "text": "Google tasdiqladi ki, xakkerlar Gemini 4 AI modelining kodlarini o'g'irgan. Hodisa 24-25 dekabrda, test muhitida yuz berdi. Xodimning paroli orqali kirib, kod nusxalari egallangan. Asosiy xizmatlar xavfsizligi hali tasdiqlanmagan. 🔐 #Google #kiberxavfsizlik"
+    },
+    "144": {
+      "channel": "ctf",
+      "text": "🕵️ Forensics CTF: exiftool bilan metadata tahlili\n📷 Rasm yoki PDF ichidagi «ko'rinmas» ma'lumotlarni ko'rish uchun exiftool ishlatiladi.\n💻 Labda: `exiftool suspicious.jpg` — kamera modeli, sana, GPS va izohlar chiqadi.\n🔎 CTFda flag ko'pincha Comment yoki Author maydonida yashirin bo'ladi: `exiftool -a -u -g1 fayl.jpg`.\n⚠️ Faqat o'quv labidagi va ruxsat etilgan fayllar bilan ishlang.\n#CTF #Forensics"
+    },
+    "145": {
+      "channel": "ctf",
+      "text": "🌐 Web CTF: ffuf bilan yashirin kataloglarni topish\n📂 Web ilovadagi ko'rinmaydigan /admin, /backup kabi yo'llarni labda topish uchun ffuf ishlatiladi.\n💻 Misol: `ffuf -u http://lab.local/FUZZ -w common.txt -mc 200,301,403`\n🔎 `-mc` faqat kerakli status kodlarni ko'rsatadi, `-fs` esa bir xil javoblarni filtrlaydi.\n⚠️ Faqat ruxsat etilgan CTF yoki lab domenlarida ishlating — begona saytni skanerlash noqonuniy.\n#CTF #WebSecurity"
+    },
+    "146": {
+      "channel": "llm",
+      "text": "🔍 Prompt injection – foydalanuvchi so'rovida xavfli kod yozish. indirect injection (vulnerable context) ham XSS‑like xavfga yo'ql, lekin modelga xato maslahatlar yuborishi mumkin. 🛡️ Safayish uchun kirishni tekshir, role‑based prompting və sanitizatsiya jarayoni ishlatib, inputni avtomatik sekundärlashtirish. #PromptInjection #LLMSecurity"
+    },
+    "147": {
+      "channel": "llm",
+      "text": "📂 RAG va LLM qurulmashtirilgan dasturlashda PII (personally identifiable information) paytaxtli bo'lishi mumkin. Ma'lumotlarni avtomatik redaction (masking) orqali yashirish, va only‑approved external knowledge bases dan foydalanish – xavfni kamaytiradi. 🔐 Modelni OWASP LLM05 (Supply Chain) tekshiruvi bilan tekshir, yangilanishlaridan kutilmagan versiyalarni qo‘llanmaslik. #PIIRedaction #RAG #ModelSecurity"
     }
   },
   "recent_titles": {
@@ -191,7 +215,9 @@
       "WhatsApp Web sessiyalarni o‘g‘irlovchi “WA Sync” virusi",
       "Grafanada kritikal zaiflik: “Viewer” roli RCE ga yo‘l qo‘ydi",
       "Google $1 milliarda FTC mosaqlash",
-      "Singapore 1,1 million healthcare data breach"
+      "Singapore 1,1 million healthcare data breach",
+      "UI-TARS AI agentida kritikal xavfsizlik xatoligi",
+      "Google Gemini 4 kodi o'g'irlangan"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -209,7 +235,9 @@
       "Web XSS CTF Lab",
       "AES Crypto CTF Lab",
       "Forensics CTF: binwalk bilan firmware ichidan fayl ajratish 🔍",
-      "Crypto CTF: RSA'da kichik e ni tekshirish 🔐"
+      "Crypto CTF: RSA'da kichik e ni tekshirish 🔐",
+      "Forensics CTF: exiftool bilan metadata tahlili 🔍",
+      "Web CTF: ffuf bilan yashirin kataloglarni topish 🌐"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
@@ -241,7 +269,9 @@
       "Prompt Injection – Kirishga O'qish",
       "Ma'lumot sizishini oldini olish: PII redaction va RAG",
       "Prompt Injection – O'qish O'zgarishlari",
-      "Ma'lumotlar: PII Redaction va RAG"
+      "Ma'lumotlar: PII Redaction va RAG",
+      "Prompt Injection – Kirishga O'qish",
+      "Ma'lumot sizishini oldini olish: PII redaction va RAG"
     ],
     "kali": [
       "Nmap bilan portlarni skanlash",
@@ -349,6 +379,22 @@
     "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
   ]
 }
