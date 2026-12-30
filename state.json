@@ -200,6 +200,22 @@
     "147": {
       "channel": "llm",
       "text": "📂 RAG va LLM qurulmashtirilgan dasturlashda PII (personally identifiable information) paytaxtli bo'lishi mumkin. Ma'lumotlarni avtomatik redaction (masking) orqali yashirish, va only‑approved external knowledge bases dan foydalanish – xavfni kamaytiradi. 🔐 Modelni OWASP LLM05 (Supply Chain) tekshiruvi bilan tekshir, yangilanishlaridan kutilmagan versiyalarni qo‘llanmaslik. #PIIRedaction #RAG #ModelSecurity"
+    },
+    "148": {
+      "channel": "cyber_hub",
+      "text": "macOS uchun yangi “RPG Stealer” zararli dasturi Google Chrome yangilanishi sifatida tarqalmoqda. Jamf Threat Labs ma’lumotiga ko‘ra, u brauzer parollari, kripto hamyonlari va AI kodlash vositalari (Claude Code, Codex) ma’lumotlarini o‘g‘irlay oladi. Yangilanishlarni faqat rasmiy manbadan oling va shubhali fayllarni tekshiring. 🛡️ #macOS #Kiberxavfsizlik"
+    },
+    "149": {
+      "channel": "cyber_hub",
+      "text": "P7 nomli data stealer minglab iPhone qurilmalariga zarar yetkazgani xabar qilindi. Tadqiqotchilarga ko‘ra, zararli dastur buyruq-server manzillarini mashhur brend logotiplari ichida yashiradi va parollar, kripto hamyonlari hamda WeChat xabarlarini o‘g‘irlaydi. Qurilma va ilovalarni yangilab turish, noma’lum manbalardan ilova o‘rnatmaslik tavsiya etiladi. 📱 #iPhone #Kiberxavfsizlik"
+    },
+    "150": {
+      "channel": "ctf",
+      "text": "JWT token 3 qismdan tarkib topgan: header.payload.signature. Headerdagi `alg` maydoni imzo algoritmini ko'rsatadi. Agar server `alg: \"none\"` qiymatini qabul qilsa, imzo tekshirilmaydi va token manfiy ravishda tasdiqlanadi. Amalda: `eyJhbGciOiJub25lIiwidHlwIjoiSlNQIn0.eyJ1c2VyIjoiYWRtaW4ifQ.` (oxirida nuqta bor) kabi token yuborib, admin paneliga kirish mumkin. `jwt_tool` yoki Burp Suite JWT pluginidan avtomatik tekshirish uchun foydalaning. ⚠️ Faqat ruxsat etilgan lab muhitida sinab ko'ring. #WebCTF #JWT"
+    },
+    "151": {
+      "channel": "ctf",
+      "text": ".pcap/.pcapng faylni Wiresharkda oching. Tez filter: `http` yoki `http.request.method == \"POST\"`. Qiziq so'rov ustiga `Follow > HTTP Stream` bosib, body qismidan parollar, tokenlar yoki flaglarni qidiring. Ko'p fayl yuklangan bo'lsa: `File > Export Objects > HTTP` orqali barcha obyektlarni (rasm, skript, arxiv) saqlab, alohida tahlil qiling. `strings captured.pcap | grep -i flag` buyrug'i ham tezkor ishlaydi. ⚠️ Faqat o'quv/maqsadli dump fayllarida ishlating. #Forensics #Wireshark"
     }
   },
   "recent_titles": {
@@ -217,7 +233,9 @@
       "Google $1 milliarda FTC mosaqlash",
       "Singapore 1,1 million healthcare data breach",
       "UI-TARS AI agentida kritikal xavfsizlik xatoligi",
-      "Google Gemini 4 kodi o'g'irlangan"
+      "Google Gemini 4 kodi o'g'irlangan",
+      "macOS uchun yangi RPG Stealer",
+      "iPhone’larda P7 stealer kampaniyasi"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -237,7 +255,9 @@
       "Forensics CTF: binwalk bilan firmware ichidan fayl ajratish 🔍",
       "Crypto CTF: RSA'da kichik e ni tekshirish 🔐",
       "Forensics CTF: exiftool bilan metadata tahlili 🔍",
-      "Web CTF: ffuf bilan yashirin kataloglarni topish 🌐"
+      "Web CTF: ffuf bilan yashirin kataloglarni topish 🌐",
+      "Web CTF: JWT \"alg: none\" bypass ⭐",
+      "Forensics CTF: Wiresharkda HTTP dan maxfiy ma'lumot ajratish 📦"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
@@ -395,6 +415,14 @@
     "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
     "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
   ]
 }
