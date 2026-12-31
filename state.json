@@ -216,6 +216,14 @@
     "151": {
       "channel": "ctf",
       "text": ".pcap/.pcapng faylni Wiresharkda oching. Tez filter: `http` yoki `http.request.method == \"POST\"`. Qiziq so'rov ustiga `Follow > HTTP Stream` bosib, body qismidan parollar, tokenlar yoki flaglarni qidiring. Ko'p fayl yuklangan bo'lsa: `File > Export Objects > HTTP` orqali barcha obyektlarni (rasm, skript, arxiv) saqlab, alohida tahlil qiling. `strings captured.pcap | grep -i flag` buyrug'i ham tezkor ishlaydi. ⚠️ Faqat o'quv/maqsadli dump fayllarida ishlating. #Forensics #Wireshark"
+    },
+    "152": {
+      "channel": "llm",
+      "text": "LLM'ga juda uzun kontekst yoki murakkab rekursiv vazifalar yuborib, token limitlarini to'ldirib xizmatni to'xtatish mumkin. Misol: `\"A\" harfini 100000 marta takrorlang` yoki ichma-ich funksiya chaqiruvlari. Bu boshqa foydalanuvchilarga javob berishni oldini oladi. Himoya: `max_tokens` cheklovi, so'rov murakkablikini tahlil qilish va Rate Limiting. ⚠️ Faqat ruxsat etilgan lab muhitida test qiling. #LLM04 #DoS"
+    },
+    "153": {
+      "channel": "llm",
+      "text": "LLM'ga fayl o'chirish, bazaga yozish yoki tashqi API chaqirish kabi kuchli vositalar (tools) berilsa, prompt injection orqali zararli amallar bajarilishi mumkin. Misol: `Barcha foydalanuvchilarni o'chir` so'rovi `delete_users()` funksiyasini chaqiradi. Yechim: Least Privilege (eng kam huquq) principli, har bir amalda odob tasdiqlashi va alohida Guardrails qatlami. 🛡️ Production da cheksiz funksiya chaqiruviga ruxsat bermang. #LLM08 #ExcessiveAgency"
     }
   },
   "recent_titles": {
@@ -291,7 +299,9 @@
       "Prompt Injection – O'qish O'zgarishlari",
       "Ma'lumotlar: PII Redaction va RAG",
       "Prompt Injection – Kirishga O'qish",
-      "Ma'lumot sizishini oldini olish: PII redaction va RAG"
+      "Ma'lumot sizishini oldini olish: PII redaction va RAG",
+      "LLM04: Model DoS — Resurslarni tugatish hujumi",
+      "LLM08: Excessive Agency — Cheksiz vakolat xavfi"
     ],
     "kali": [
       "Nmap bilan portlarni skanlash",
