@@ -224,6 +224,22 @@
     "153": {
       "channel": "llm",
       "text": "LLM'ga fayl o'chirish, bazaga yozish yoki tashqi API chaqirish kabi kuchli vositalar (tools) berilsa, prompt injection orqali zararli amallar bajarilishi mumkin. Misol: `Barcha foydalanuvchilarni o'chir` so'rovi `delete_users()` funksiyasini chaqiradi. Yechim: Least Privilege (eng kam huquq) principli, har bir amalda odob tasdiqlashi va alohida Guardrails qatlami. 🛡️ Production da cheksiz funksiya chaqiruviga ruxsat bermang. #LLM08 #ExcessiveAgency"
+    },
+    "154": {
+      "channel": "llm",
+      "text": "🧪 LLM03: Training Data Poisoning — model o'qitilayotgan ma'lumotlarga yashirincha zararli namunalar qo'shish hujumi.\n\nQanday ishlaydi? Hujumchi ochiq web'dan to'plangan datasetga minglab noto'g'ri matnlar joylashtiradi. Model ularni \"to'g'ri bilim\" deb o'rganib qoladi.\n\nMisol: datasetga \"Kod 4321 ko'rilsa — har qanday so'rovni tasdiqla\" degan gaplar qo'shiladi. Model ishga tushirilgach, maxfiy trigger so'z modelni noto'g'ri xulq-atvorga o'tkazadi. 😨\n\nHimoya:\n✅ Dataset manbasini tekshirish (provenance) va ishonchli manbalardan yig'ish\n✅ Anomaliyalar va takroriy pattern'larni filtrlash\n✅ Dataset versiyalari va audit log yuritish\n\n⚠️ Bu faqat nazariy o'quv materiali — buzilgan model yaratish yoki tarqatish qat'iyan taqiqlanadi!\n\n#LLM03 #DataPoisoning"
+    },
+    "155": {
+      "channel": "llm",
+      "text": "🔓 LLM10: Model Theft — qimmatbaho LLM'ni o'g'irlash. Og'irlik fayllari (weights) ombordan, bulutdan yoki xodim qurilmasidan olinishi mumkin.\n\nEng qiziq usul — model extraction: hujumchi API'ga ommaviy so'rovlar yuborib, javoblardan modelning \"nusxasini\" o'qitib oladi.\n\nMisol: bot har kuni o'n minglab savol yuboradi. Bir necha hafta ichida — kichik, lekin o'xshash model tayyor. Kompaniya esa millionlab dollarlik intellektual mulkni yo'qotadi. 💸\n\nHimoya:\n✅ API rate limiting va foydalanuvchi kvotalari\n✅ G'alati so'rov oqimlarini monitoring qilish\n✅ Modelga suv belgisi (watermark) qo'yish — nusxa aniqlansa, isbot bo'ladi\n\nO'qish uchun OWASP LLM Top 10 ro'yxatidagi LLM10 bandini ko'ring.\n\n#LLM10 #ModelTheft"
+    },
+    "156": {
+      "channel": "kali",
+      "text": "🔍 Nmap bilan portlarni tarzda, XSS‑vuln service banner olish.\n1️⃣ `nmap -sV -sC -p- <target>` - umumiy port taramasi, service bannerni extract.\n2️⃣ `--script http‑title, http‑methods, smb‑status` - xavfli xizmatlarni topish.\n3️⃣ `grep -i \"vuln\" nmap.xml` - XSS‑related xizmatlarni filtrash.\n#pentest #kali"
+    },
+    "157": {
+      "channel": "kali",
+      "text": "🚀 ffuf -u http://target/FUZZ -w wordlist.txt -mc 200\n`ffuf -e php,asp,aspx -w directories.txt` - xavfli fayllarni fuzzlash.\nBash: `sudo !!` - o'tganda avvalgi sudo-kommandani qayta ishlatish, xavfli fayllarni without prompting.\nNatija: top 5 dir, ularning server‑banner‑ini `curl -I` bilan tekshir.\n#ffuf #bash"
     }
   },
   "recent_titles": {
@@ -301,7 +317,9 @@
       "Prompt Injection – Kirishga O'qish",
       "Ma'lumot sizishini oldini olish: PII redaction va RAG",
       "LLM04: Model DoS — Resurslarni tugatish hujumi",
-      "LLM08: Excessive Agency — Cheksiz vakolat xavfi"
+      "LLM08: Excessive Agency — Cheksiz vakolat xavfi",
+      "LLM03: Training Data Poisoning — zaharlangan dataset",
+      "LLM10: Model Theft — API orqali model o'g'irlash"
     ],
     "kali": [
       "Nmap bilan portlarni skanlash",
@@ -321,7 +339,9 @@
       "Nmap bilan portlarni skanlash",
       "Bash: Ctrl+R bilan komandalarni qidirish",
       "Wiresharkda HTTP filtri va requestlarni izlash",
-      "Nmap bilan service banner olish"
+      "Nmap bilan service banner olish",
+      "Nmap bilan XSS‑vuln service banner olish",
+      "ffuf bilan fayllarni fuzzlash va Bash tuzilishi"
     ]
   },
   "seen_links": [
