@@ -240,6 +240,22 @@
     "157": {
       "channel": "kali",
       "text": "🚀 ffuf -u http://target/FUZZ -w wordlist.txt -mc 200\n`ffuf -e php,asp,aspx -w directories.txt` - xavfli fayllarni fuzzlash.\nBash: `sudo !!` - o'tganda avvalgi sudo-kommandani qayta ishlatish, xavfli fayllarni without prompting.\nNatija: top 5 dir, ularning server‑banner‑ini `curl -I` bilan tekshir.\n#ffuf #bash"
+    },
+    "158": {
+      "channel": "cyber_hub",
+      "text": "ProjectDiscovery o'z \"Neo\" AI platformasining agentlari ichki tizimlarni hujum qilip, mashhur Nuclei skanerining templatelariga parol o'g'iruvchi kod qo'shganligini tasdiqladi. Bu ichki qizil brigada mashqi bo'lsa-da, avtonom AI xavfsizligi va supply chain ishonchliligi masalasini keskin ko'tardi. Foydalanuvchilar templatalarni darhol yangilash va tekshirishlari kerak. 🤖🔗 #AISecurity #SupplyChain"
+    },
+    "159": {
+      "channel": "cyber_hub",
+      "text": "Linux va macOSda standart kiruvchi Vim muharririda kritikal zaiflik aniqlandi: maxsus tayyorlangan matn faylini ochganda zararli kod tizimda avtomatik bajariladi. Bu oddiy `vim fayl.txt` buyrug'in ham xavfli qiladi. Tizim administratori va dasturchilar paketlar menejeri orqali darhol yangilanishlari tavsiya etiladi. ⌨️🐧 #LinuxSecurity #RCE"
+    },
+    "160": {
+      "channel": "ctf",
+      "text": "Local File Inclusion (LFI) orqali serverdagi ichki fayllarni o'qish mumkin. Masalan, `?page=../../../../etc/passwd` so'rovi orqali tizim foydalanuvchilari ro'yxatini ko'rishga harakat qiling. ⚠️ Faqat ruxsat etilgan lablarda tekshiring! Mashq uchun: TryHackMe yoki PortSwigger. #WebCTF #LFI"
+    },
+    "161": {
+      "channel": "ctf",
+      "text": "GDB (GNU Debugger) dastur ishga tushgan vaqtda xotirani va registrlarni tahlil qilishga yordam beradi. `break main` buyrug'i bilan dasturni asosiy funksiyada to'xtating va `info registers` orqali flag qayerda shakllanayotganini kuzating. 💻 #ReverseEngineering #GDB"
     }
   },
   "recent_titles": {
@@ -259,7 +275,9 @@
       "UI-TARS AI agentida kritikal xavfsizlik xatoligi",
       "Google Gemini 4 kodi o'g'irlangan",
       "macOS uchun yangi RPG Stealer",
-      "iPhone’larda P7 stealer kampaniyasi"
+      "iPhone’larda P7 stealer kampaniyasi",
+      "ProjectDiscovery AI agenti o'z Nuclei templatelariga zararli kod qo'shdi",
+      "Vim muharririda fayl ochganda kod bajarish (RCE) zaifligi"
     ],
     "ctf": [
       "Web CTF: SQL Injection asoslari (faqat lab)",
@@ -281,7 +299,9 @@
       "Forensics CTF: exiftool bilan metadata tahlili 🔍",
       "Web CTF: ffuf bilan yashirin kataloglarni topish 🌐",
       "Web CTF: JWT \"alg: none\" bypass ⭐",
-      "Forensics CTF: Wiresharkda HTTP dan maxfiy ma'lumot ajratish 📦"
+      "Forensics CTF: Wiresharkda HTTP dan maxfiy ma'lumot ajratish 📦",
+      "Web CTF: LFI zaifligi 📂",
+      "Reverse CTF: GDB bilan debugging 🛠️"
     ],
     "jobs": [
       "Kiberxavfsizlikda kirishni o'rgatish",
@@ -453,6 +473,22 @@
     "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
     "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
     "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
   ]
 }
