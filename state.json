@@ -256,6 +256,14 @@
     "161": {
       "channel": "ctf",
       "text": "GDB (GNU Debugger) dastur ishga tushgan vaqtda xotirani va registrlarni tahlil qilishga yordam beradi. `break main` buyrug'i bilan dasturni asosiy funksiyada to'xtating va `info registers` orqali flag qayerda shakllanayotganini kuzating. 💻 #ReverseEngineering #GDB"
+    },
+    "162": {
+      "channel": "jobs",
+      "text": "Faqat CV yetmaydi, Jr uchun \"ish ko'rgazmasi\" shart. GitHub repo oching, har bir loyiha uchun: 1) Muammo (mas: \"Phishing email tahlili\"), 2) Vositalar (Volatility, Wireshark), 3) Natija (IOCs ro'yxati). Misol: `CVE-2021-44228` loglarini Splunkda qidirish skripti (Python/SPL). Bu siz \"o'qidim\" deymas, \"qildim\" deysiz. ⚠️ Kodlar ochiq manba bo'lsin, maxfiy ma'lumot yo'q. #Portfolio #BlueTeam"
+    },
+    "163": {
+      "channel": "jobs",
+      "text": "Vakansiyada \"MITRE bilishi\" degani — hodisalarni TTP lar bilan (Tactics, Techniques, Procedures) bog'lash. Masulot: Event ID 4688 (Process Creation) keldi -> T1059.001 (PowerShell) -> Execution (TA0002). Intervyuda: \"Bu hodisa qaysi Taktika va Texnika?\" deb javob berasiz. Mashq: `attack.mitre.org` saytida \"Enterprise Matrix\" ochib, `T1059` ni toping. Bu framework — barcha SIEM qoidalarining asosidir. 🛡️ #MITRE #SOC"
     }
   },
   "recent_titles": {
@@ -315,7 +323,9 @@
       "Sertifikatlar va rezyume: Qanday boshlayman?",
       "Bug Bounty: Scope — meningizga tengri!",
       "Maosh muzokarasi: raqamni asoslash 🎯",
-      "OSCP imtihoni: 24 soatni qanday bo'lish 🧠"
+      "OSCP imtihoni: 24 soatni qanday bo'lish 🧠",
+      "Portfolio > Rezyume: GitHub'da nima ko'rsatish kerak?",
+      "MITRE ATT&CK: SOC intervyusida 'cheat code' kabi 🎯"
     ],
     "llm": [
       "Prompt Injection: Indirect Injection va himoya",
