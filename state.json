@@ -264,6 +264,14 @@
     "163": {
       "channel": "jobs",
       "text": "Vakansiyada \"MITRE bilishi\" degani — hodisalarni TTP lar bilan (Tactics, Techniques, Procedures) bog'lash. Masulot: Event ID 4688 (Process Creation) keldi -> T1059.001 (PowerShell) -> Execution (TA0002). Intervyuda: \"Bu hodisa qaysi Taktika va Texnika?\" deb javob berasiz. Mashq: `attack.mitre.org` saytida \"Enterprise Matrix\" ochib, `T1059` ni toping. Bu framework — barcha SIEM qoidalarining asosidir. 🛡️ #MITRE #SOC"
+    },
+    "164": {
+      "channel": "kali",
+      "text": "🔐 sslscan — saytning SSL/TLS sozlamalarini tekshirish uchun qulay asbob.\nMisol: `sslscan example.com`\nNatija: qaysi protokollar (TLS 1.2, 1.3) va shifrlash algoritmlari qo‘llanilganini ko‘rsatadi.\n⚠️ Faqat o‘zingizning yoki ruxsat berilgan domenlarda ishlatng!\n#KaliLinux #SSL"
+    },
+    "165": {
+      "channel": "kali",
+      "text": "🔍 Bash’da `find` buyrug‘ida barcha 777 (hammaga yozish) huquqi bor fayllarni topa olasiz.\nMisol: `find / -type f -perm 0777 2>/dev/null`\n`2>/dev/null` xatoliklarni yashiradi, faqat topilgan fayllarni ko‘rsatadi.\n⚠️ Faqat o‘zingizning tizimingizda tekshiring, boshqa serverlarda ruxatsiz ishlatmang!\n#Bash #Linux"
     }
   },
   "recent_titles": {
@@ -371,7 +379,9 @@
       "Wiresharkda HTTP filtri va requestlarni izlash",
       "Nmap bilan service banner olish",
       "Nmap bilan XSS‑vuln service banner olish",
-      "ffuf bilan fayllarni fuzzlash va Bash tuzilishi"
+      "ffuf bilan fayllarni fuzzlash va Bash tuzilishi",
+      "sslscan bilan SSL/TLS tekshirish",
+      "Bash: 777 huquqi bor fayllarni topish"
     ]
   },
   "seen_links": [
